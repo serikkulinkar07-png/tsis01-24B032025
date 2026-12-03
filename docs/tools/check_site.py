@@ -94,6 +94,18 @@ def main():
         ext = page.eval_on_selector_all("a[href^='http']", "els => els.map(e => e.href)")
         check("external links use https", all(h.startswith("https://") for h in ext), str(ext))
 
+        # No element may stick out of the viewport around the menu breakpoint (review finding F-01/F-02)
+        for width in (1100, 1150, 1201, 1280):
+            page.set_viewport_size({"width": width, "height": 860})
+            bad = {}
+            for lang in LANGS:
+                page.get_by_test_id(f"lang-{lang}").click()
+                ov = page.evaluate(OVERFLOW_JS)
+                if ov["outside"] or ov["scrollWidth"] > ov["width"]:
+                    bad[lang] = ov
+            check(f"{width}px header and page fit in kk/ru/en", not bad, bad or "no element past the viewport")
+        page.set_viewport_size({"width": 1366, "height": 860})
+
         # Mobile 375 px
         m = browser.new_context(viewport={"width": 375, "height": 780}, is_mobile=True, has_touch=True, locale="en-US")
         mp = m.new_page()
@@ -101,8 +113,9 @@ def main():
         mp.goto(url, wait_until="networkidle")
         for lang in LANGS:
             mp.get_by_test_id(f"lang-{lang}").click()
-            sw, cw = mp.evaluate("[document.documentElement.scrollWidth, document.documentElement.clientWidth]")
-            check(f"375px no horizontal scroll ({lang})", sw <= cw, f"scrollWidth={sw} clientWidth={cw}")
+            ov = mp.evaluate(OVERFLOW_JS)
+            check(f"375px no horizontal scroll ({lang})",
+                  ov["scrollWidth"] <= ov["width"] and ov["bodyScroll"] <= ov["width"] and not ov["outside"], ov)
             if shots:
                 mp.screenshot(path=str(shots / f"mobile-{lang}.png"))
         check("375px language buttons visible", all(mp.get_by_test_id(f"lang-{l}").is_visible() for l in LANGS))
