@@ -29,4 +29,10 @@ def load_translations():
     """Parse src/js/i18n.js into {lang: {key: text}} (the file is a JS object literal with JSON values)."""
     text = (SRC / "js" / "i18n.js").read_text(encoding="utf-8")
     body = text.split("window.TRANSLATIONS =", 1)[1].strip().rstrip(";")
-    return json.loads(re.sub(r"\n  (kk|ru|en): \{", r'\n  "\1": {', body))
+    try:
+        return json.loads(re.sub(r"\n  (kk|ru|en): \{", r'\n  "\1": {', body))
+    except json.JSONDecodeError as err:
+        raise SystemExit(
+            f"src/js/i18n.js is no longer JSON-compatible ({err}). Keep the format: two-space indented "
+            '`  en: {`, double-quoted keys and values, no trailing commas, no comments inside the object.'
+        ) from err

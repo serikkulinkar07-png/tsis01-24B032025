@@ -2,6 +2,8 @@
  * All translatable text of the site (NFR-06).
  * Every language must have exactly the same keys — checked by docs/tools/check_site.py.
  * The English strings are also written in index.html as the no-JavaScript default (D-05).
+ * Keep the object JSON-compatible (double quotes, no trailing commas, no comments inside):
+ * the test scripts parse it with docs/tools/site_utils.py::load_translations().
  */
 window.TRANSLATIONS = {
   en: {
