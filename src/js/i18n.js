@@ -38,6 +38,7 @@ window.TRANSLATIONS = {
     "education.kbtu_name": "Kazakh-British Technical University (KBTU)",
     "education.kbtu_text": "Major: Information Systems. Third-year student.",
     "education.school_label": "Previous school",
+    "education.school_name": "Republican Physics and Mathematics School",
     "education.school_text": "My school years: robotics, team competitions and volunteering — more in Activities.",
 
     "subjects.title": "Completed subjects",
@@ -150,6 +151,7 @@ window.TRANSLATIONS = {
     "education.kbtu_name": "Казахстанско-Британский технический университет (КБТУ)",
     "education.kbtu_text": "Направление: «Информационные системы». Студентка третьего курса.",
     "education.school_label": "Предыдущая школа",
+    "education.school_name": "Республиканская физико-математическая школа (РФМШ)",
     "education.school_text": "Школьные годы: робототехника, командные соревнования и волонтёрство — подробнее в разделе «Активности».",
 
     "subjects.title": "Пройденные предметы",
@@ -262,6 +264,7 @@ window.TRANSLATIONS = {
     "education.kbtu_name": "Қазақстан-Британ техникалық университеті (ҚБТУ)",
     "education.kbtu_text": "Мамандығы: «Ақпараттық жүйелер». Үшінші курс студенті.",
     "education.school_label": "Бұрынғы мектеп",
+    "education.school_name": "Республикалық физика-математика мектебі (РФММ)",
     "education.school_text": "Мектеп жылдары: робототехника, командалық жарыстар және волонтерлік — толығырақ «Белсенділік» бөлімінде.",
 
     "subjects.title": "Өтілген пәндер",

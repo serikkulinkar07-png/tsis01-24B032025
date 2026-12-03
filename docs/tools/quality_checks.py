@@ -167,7 +167,7 @@ def main():
         page.wait_for_timeout(900)
         edu = page.locator("[data-section=education]").inner_text()
         in_view = page.evaluate("Math.abs(document.getElementById('education').getBoundingClientRect().top) < 120")
-        record("ac04_education_link", in_view and all(s in edu for s in ["KBTU", "Information Systems", "Third-year", "NSPMS"]), edu.replace("\n", " | ")[:200])
+        record("ac04_education_link", in_view and all(s in edu for s in ["KBTU", "Information Systems", "Third-year", "Republican Physics and Mathematics School"]), edu.replace("\n", " | ")[:200])
         page.screenshot(path=str(out / "t04-education.png"))
         subj = {}
         for lang in ["en", "ru", "kk"]:
