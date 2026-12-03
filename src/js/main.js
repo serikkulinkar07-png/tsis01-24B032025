@@ -121,9 +121,10 @@
     document.addEventListener("keydown", function (event) {
       if (event.key === "Escape" && isMenuOpen()) { setMenu(false); menuBtn.focus(); }
     });
-    // Close the mobile menu when the layout switches to desktop.
+    // Close the mobile menu when the layout switches to desktop. The breakpoint
+    // lives only in CSS: on desktop the menu button is hidden (display: none).
     window.addEventListener("resize", function () {
-      if (window.innerWidth > 1080 && isMenuOpen()) setMenu(false);
+      if (isMenuOpen() && window.getComputedStyle(menuBtn).display === "none") setMenu(false);
     });
   }
 
