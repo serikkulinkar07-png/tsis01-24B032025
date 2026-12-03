@@ -29,3 +29,14 @@ Options -Indexes
 # Correct UTF-8 for text files
 AddDefaultCharset UTF-8
 AddCharset UTF-8 .html .css .js .svg
+
+# Explicit MIME types (needed with X-Content-Type-Options: nosniff on older Apache configs)
+AddType image/webp .webp
+AddType image/svg+xml .svg
+
+# Caching: static assets for a month, HTML always revalidated (so updates appear immediately)
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 month"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
