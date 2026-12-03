@@ -79,14 +79,15 @@
     }
 
     updateMenuLabel();
-    saveLang(lang);
   }
 
   function initLanguage() {
     var buttons = document.querySelectorAll("[data-lang]");
     for (var i = 0; i < buttons.length; i++) {
       buttons[i].addEventListener("click", function (event) {
-        setLanguage(event.currentTarget.getAttribute("data-lang"));
+        var lang = event.currentTarget.getAttribute("data-lang");
+        setLanguage(lang);
+        saveLang(lang); // remember only a language the visitor chose (FR-03)
       });
     }
     setLanguage(detectInitialLang());
