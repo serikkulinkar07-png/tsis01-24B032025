@@ -150,9 +150,15 @@ def main():
         page.get_by_test_id("lang-en").click()
         page.locator("#site-nav a[href='#education']").click()
         page.wait_for_timeout(900)
-        edu = page.locator("[data-section=education]").inner_text()
         in_view = page.evaluate("Math.abs(document.getElementById('education').getBoundingClientRect().top) < 120")
-        record("ac04_education_link", in_view and all(s in edu for s in ["KBTU", "Information Systems", "Third-year", "Republican Physics and Mathematics School"]), edu.replace("\n", " | ")[:200])
+        edu_ok = {}
+        for lang in ["en", "ru", "kk"]:
+            page.get_by_test_id(f"lang-{lang}").click()
+            edu = page.locator("[data-section=education]").inner_text()
+            d = dictionary[lang]
+            edu_ok[lang] = all(d[k] in edu for k in ["education.kbtu_name", "education.kbtu_text", "education.school_name"])
+        page.get_by_test_id("lang-en").click()
+        record("ac04_education_link", in_view and all(edu_ok.values()), {"in_view": in_view, "kbtu+major+year+school per language": edu_ok})
         page.screenshot(path=str(out / "t04-education.png"))
         subj = {}
         for lang in ["en", "ru", "kk"]:

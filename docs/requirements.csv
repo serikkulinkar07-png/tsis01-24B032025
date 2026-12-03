@@ -3,7 +3,7 @@ FR-01,FR,,Visitor can switch the language between Kazakh Russian and English on 
 FR-02,FR,,Switching language updates the html lang attribute to kk ru or en and translates the page title and meta description,high,1
 FR-03,FR,,The site remembers the visitor's last chosen language on the next visit,medium,1
 FR-04,FR,,The intro section shows the owner's name a short headline and a short introduction,high,1
-FR-05,FR,,The education section shows KBTU the Information Systems major the current study year and the previous school РФМШ (Republican Physics and Mathematics School),high,1
+FR-05,FR,,The education section shows KBTU the Information Systems major the current study year and the previous school (РФМШ — Republican Physics and Mathematics School) named in the selected language,high,1
 FR-06,FR,,The subjects section lists completed subjects with an accurate one-line description of each,high,2
 FR-07,FR,,The activities section shows school activities (robotics competitions volunteering) achievements and interests (swimming chess Turkish TV series),high,1
 FR-08,FR,,The projects section describes the Smart Companion / Smart Truck Kit team project and the owner's role using only confirmed facts,high,2
