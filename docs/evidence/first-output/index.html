@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inkar Serikkul — Information Systems student at KBTU</title>
+  <meta name="description" content="Personal website of Inkar Serikkul: education at KBTU, completed subjects, activities, projects and plans in business analysis.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0c11">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#intro" data-i18n-attr="aria-label:nav.home" aria-label="Inkar Serikkul — back to top">
+        <span class="brand-mark" aria-hidden="true">IS</span>
+        <span class="brand-name">Inkar Serikkul</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" data-i18n-attr="aria-label:nav.main" aria-label="Main navigation">
+        <ul>
+          <li><a href="#intro" data-i18n="nav.intro">About</a></li>
+          <li><a href="#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#subjects" data-i18n="nav.subjects">Subjects</a></li>
+          <li><a href="#activities" data-i18n="nav.activities">Activities</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+          <li><a href="#privacy" data-i18n="nav.privacy">Privacy</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" data-i18n-attr="aria-label:nav.lang" aria-label="Choose language">
+          <button type="button" class="lang-btn" data-lang="kk" data-testid="lang-kk" lang="kk" aria-label="Қазақша" aria-pressed="false">KK</button>
+          <button type="button" class="lang-btn" data-lang="ru" data-testid="lang-ru" lang="ru" aria-label="Русский" aria-pressed="false">RU</button>
+          <button type="button" class="lang-btn" data-lang="en" data-testid="lang-en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+        </div>
+        <button type="button" class="menu-btn" data-testid="menu" aria-controls="site-nav" aria-expanded="false" data-i18n-attr="aria-label:nav.menu_open" aria-label="Open menu">
+          <span class="menu-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- INTRO (FR-04) -->
+    <section id="intro" class="hero" data-section="intro" aria-labelledby="intro-title">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow" data-i18n="intro.eyebrow">Technology meets Business</p>
+          <h1 id="intro-title" class="hero-title">Inkar Serikkul</h1>
+          <p class="hero-lead" data-i18n="intro.lead">I am a third-year Information Systems student at KBTU. I am interested in technology, business and problem-solving — and in how IT helps a business work better.</p>
+          <ul class="hero-facts">
+            <li data-i18n="intro.fact1">Information Systems</li>
+            <li data-i18n="intro.fact2">3rd year, KBTU</li>
+            <li data-i18n="intro.fact3">Business Analysis</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact" data-i18n="intro.cta_primary">Contact me</a>
+            <a class="btn btn-ghost" href="#education" data-i18n="intro.cta_secondary">My education</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <picture>
+            <source srcset="img/inkar-portrait.webp" type="image/webp">
+            <img src="img/inkar-portrait.jpg" width="640" height="800" alt="Portrait of Inkar Serikkul" data-i18n-attr="alt:intro.photo_alt">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION (FR-05) -->
+    <section id="education" class="section" data-section="education" aria-labelledby="education-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-num" aria-hidden="true">01</span>
+          <h2 id="education-title" data-i18n="education.title">Education</h2>
+          <p class="section-lead" data-i18n="education.lead">Where I study now and where I come from.</p>
+        </header>
+        <div class="grid grid-2">
+          <article class="card reveal">
+            <p class="card-label" data-i18n="education.kbtu_label">University · now</p>
+            <h3 data-i18n="education.kbtu_name">Kazakh-British Technical University (KBTU)</h3>
+            <p data-i18n="education.kbtu_text">Major: Information Systems. Third-year student.</p>
+          </article>
+          <article class="card reveal">
+            <p class="card-label" data-i18n="education.school_label">Previous school</p>
+            <h3>NSPMS</h3>
+            <p data-i18n="education.school_text">My school years: robotics, team competitions and volunteering — more in Activities.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUBJECTS (FR-06) -->
+    <section id="subjects" class="section" data-section="subjects" aria-labelledby="subjects-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-num" aria-hidden="true">02</span>
+          <h2 id="subjects-title" data-i18n="subjects.title">Completed subjects</h2>
+          <p class="section-lead" data-i18n="subjects.lead">Courses I have completed and what I learned in them.</p>
+        </header>
+        <ul class="grid grid-3 subject-list">
+          <li class="card subject reveal"><h3 data-i18n="subjects.s1_name">Programming Principles</h3><p data-i18n="subjects.s1_desc">Fundamentals of programming in Python/C++.</p></li>
+          <li class="card subject reveal"><h3 data-i18n="subjects.s2_name">Databases</h3><p data-i18n="subjects.s2_desc">SQL and database design.</p></li>
+          <li class="card subject reveal"><h3 data-i18n="subjects.s3_name">Web Development</h3><p data-i18n="subjects.s3_desc">HTML, CSS and JavaScript.</p></li>
+          <li class="card subject reveal"><h3 data-i18n="subjects.s4_name">Discrete Mathematics</h3><p data-i18n="subjects.s4_desc">Logic, sets and graphs.</p></li>
+          <li class="card subject reveal"><h3 data-i18n="subjects.s5_name">IELTS preparation</h3><p data-i18n="subjects.s5_desc">Academic English: reading, writing, listening and speaking.</p></li>
+          <li class="card subject reveal"><h3 data-i18n="subjects.s6_name">Kazakh Language</h3><p data-i18n="subjects.s6_desc">Professional vocabulary and terminology in my native language.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ACTIVITIES, ACHIEVEMENTS, INTERESTS (FR-07) -->
+    <section id="activities" class="section" data-section="activities" aria-labelledby="activities-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-num" aria-hidden="true">03</span>
+          <h2 id="activities-title" data-i18n="activities.title">Activities &amp; interests</h2>
+          <p class="section-lead" data-i18n="activities.lead">What I did at school, what I achieved and what I enjoy.</p>
+        </header>
+        <div class="grid grid-3">
+          <article class="card reveal">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+            <h3 data-i18n="activities.g1">School activities</h3>
+            <ul class="dot-list">
+              <li data-i18n="activities.a1">Robotics and team competitions</li>
+              <li data-i18n="activities.a2">Volunteering</li>
+              <li data-i18n="activities.a3">Teamwork in school projects</li>
+              <li data-i18n="activities.a4">A trip to Moscow connected with my team's activities</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0V4Z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 14v4M8 21h8"/></svg>
+            <h3 data-i18n="activities.g2">Achievements</h3>
+            <ul class="dot-list">
+              <li data-i18n="activities.ach1">Robotics competition experience and team accomplishments</li>
+              <li data-i18n="activities.ach2">An educational opportunity that gave one year of preparation for studying abroad</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>
+            <h3 data-i18n="activities.g3">Interests</h3>
+            <ul class="chip-list">
+              <li data-i18n="activities.i1">Swimming</li>
+              <li data-i18n="activities.i2">Chess</li>
+              <li data-i18n="activities.i3">Turkish TV series</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS (FR-08) -->
+    <section id="projects" class="section" data-section="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-num" aria-hidden="true">04</span>
+          <h2 id="projects-title" data-i18n="projects.title">Projects</h2>
+          <p class="section-lead" data-i18n="projects.lead">Team work I took part in.</p>
+        </header>
+        <article class="card project reveal">
+          <p class="card-label" data-i18n="projects.p1_tag">School team project · Transportation</p>
+          <h3>Smart Companion / Smart Truck Kit</h3>
+          <p data-i18n="projects.p1_text">A transportation-related project that I worked on with my school team.</p>
+          <p class="project-role"><strong data-i18n="projects.p1_role_label">My role</strong> <span data-i18n="projects.p1_role">The idea and the design.</span></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PLANS (FR-09) -->
+    <section id="plans" class="section" data-section="plans" aria-labelledby="plans-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-num" aria-hidden="true">05</span>
+          <h2 id="plans-title" data-i18n="plans.title">Future plans</h2>
+          <p class="section-lead" data-i18n="plans.lead">Where I am heading.</p>
+        </header>
+        <ol class="timeline">
+          <li class="reveal"><span class="timeline-label" data-i18n="plans.s1_label">Now</span><p data-i18n="plans.s1">Third-year Information Systems student at KBTU.</p></li>
+          <li class="reveal"><span class="timeline-label" data-i18n="plans.s2_label">Next</span><p data-i18n="plans.s2">Continue my IT education and grow in business analysis.</p></li>
+          <li class="reveal"><span class="timeline-label" data-i18n="plans.s3_label">Goal</span><p data-i18n="plans.s3">A business-analysis or business-oriented technology role that connects IT and business.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACT (FR-10) -->
+    <section id="contact" class="section" data-section="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-num" aria-hidden="true">06</span>
+          <h2 id="contact-title" data-i18n="contact.title">Contact</h2>
+          <p class="section-lead" data-i18n="contact.lead">The best way to reach me is by email or LinkedIn.</p>
+        </header>
+        <ul class="contact-list reveal">
+          <li>
+            <a class="contact-link" href="mailto:serikkul.inkar07@gmail.com">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>
+              <span><span class="contact-kind" data-i18n="contact.email">Email</span><span class="contact-value">serikkul.inkar07@gmail.com</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="contact-link" href="https://www.linkedin.com/in/inkar-serikkul-10b0bb454" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.5v.01M12 16v-5.5M12 13a2.5 2.5 0 0 1 5 0v3"/></svg>
+              <span><span class="contact-kind">LinkedIn</span><span class="contact-value">inkar-serikkul</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="contact-link" href="https://github.com/serikkulinkar07-png" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5a3 3 0 0 0-.8-2.3c2.7-.3 5.6-1.3 5.6-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.6 2.5 5.6 2.8 5.6 2.8a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.2c0 4.6 2.9 5.7 5.6 6a3 3 0 0 0-.8 2.3V21"/></svg>
+              <span><span class="contact-kind">GitHub</span><span class="contact-value">serikkulinkar07-png</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PRIVACY (FR-11) -->
+    <section id="privacy" class="section section-privacy" data-section="privacy" aria-labelledby="privacy-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-num" aria-hidden="true">07</span>
+          <h2 id="privacy-title" data-i18n="privacy.title">Privacy</h2>
+        </header>
+        <div class="card reveal">
+          <p data-i18n="privacy.p1">This site shows only what I chose to publish: my name, education, subjects, activities, projects, plans and professional links.</p>
+          <p data-i18n="privacy.p2">I do not publish my phone number, home address, grades or documents. Teammates are mentioned only as a team, without names.</p>
+          <p data-i18n="privacy.p3">The site itself sets no cookies and uses no analytics or forms. Your language choice is stored only in your own browser (localStorage) and is never sent anywhere. The free hosting provider (InfinityFree) may set its own technical security cookie.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Inkar Serikkul · <span data-i18n="footer.ai">Built with AI assistance (Claude) and reviewed by me.</span></p>
+      <p>
+        <a href="https://github.com/serikkulinkar07-png/tsis01-24B032025" target="_blank" rel="noopener noreferrer" data-i18n="footer.source">Source code on GitHub</a>
+        · <a href="#intro" data-i18n="footer.top">Back to top</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
