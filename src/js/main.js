@@ -157,7 +157,7 @@
         if (!entry.isIntersecting) return;
         for (var id in byId) byId[id].removeAttribute("aria-current");
         var link = byId[entry.target.id];
-        if (link) link.setAttribute("aria-current", "true");
+        if (link) link.setAttribute("aria-current", "location");
       });
     }, { rootMargin: "-45% 0px -50% 0px" });
 
