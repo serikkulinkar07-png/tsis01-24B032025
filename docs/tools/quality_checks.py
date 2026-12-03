@@ -9,35 +9,21 @@ Usage:
 Writes DIR/quality-results.json and screenshots (default DIR = docs/evidence/tests).
 Chromium only (Firefox/WebKit are not installed in the build environment).
 """
-import functools
-import http.server
 import json
 import re
-import socketserver
 import sys
-import threading
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
-ROOT = Path(__file__).resolve().parents[2]
-SRC = ROOT / "src"
+from site_utils import ROOT, load_translations, serve_src
+
 RESULTS = {}
 
 
 def record(key, ok, detail):
     RESULTS[key] = {"pass": bool(ok), "detail": detail}
     print(("PASS " if ok else "FAIL ") + key + f"  — {detail}")
-
-
-def serve():
-    class Quiet(http.server.SimpleHTTPRequestHandler):
-        def log_message(self, *a):
-            pass
-    socketserver.TCPServer.allow_reuse_address = True
-    httpd = socketserver.TCPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(SRC)))
-    threading.Thread(target=httpd.serve_forever, daemon=True).start()
-    return httpd, f"http://127.0.0.1:{httpd.server_address[1]}/"
 
 
 # ---- WCAG contrast (computed in the page) --------------------------------
@@ -126,9 +112,8 @@ def main():
     httpd = None
     url = args[0] if args else None
     if not url:
-        httpd, url = serve()
-    body = (SRC / "js" / "i18n.js").read_text(encoding="utf-8").split("window.TRANSLATIONS =", 1)[1].strip().rstrip(";")
-    dictionary = json.loads(re.sub(r"\n  (kk|ru|en): \{", r'\n  "\1": {', body))
+        httpd, url = serve_src()
+    dictionary = load_translations()
 
     with sync_playwright() as p:
         br = p.chromium.launch()
