@@ -16,7 +16,7 @@ from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
-from site_utils import ROOT, load_translations, serve_src
+from site_utils import LOAD_ALL_IMAGES_JS, ROOT, load_translations, serve_src
 
 RESULTS = {}
 
@@ -282,6 +282,8 @@ def main():
         wp = br.new_page(); sizes = []
         wp.on("response", lambda resp: sizes.append((resp.url, len(resp.body()))))
         wp.goto(url, wait_until="networkidle")
+        wp.evaluate(LOAD_ALL_IMAGES_JS)
+        wp.wait_for_timeout(500)
         total = sum(s for _, s in sizes)
         record("page_weight", total < 1_500_000, {"bytes": total, "requests": len(sizes)})
         br.close()
