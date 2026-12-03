@@ -114,13 +114,28 @@
 
   function initMenu() {
     if (!menuBtn || !nav) return;
-    menuBtn.addEventListener("click", function () { setMenu(!isMenuOpen()); });
+    menuBtn.addEventListener("click", function () {
+      var open = !isMenuOpen();
+      setMenu(open);
+      // The nav comes before the button in the DOM, so move keyboard focus into it.
+      if (open) { var first = nav.querySelector("a"); if (first) first.focus(); }
+    });
     nav.addEventListener("click", function (event) {
       if (event.target.closest("a")) setMenu(false);
     });
     document.addEventListener("keydown", function (event) {
       if (event.key === "Escape" && isMenuOpen()) { setMenu(false); menuBtn.focus(); }
     });
+    // Close when the visitor clicks outside the menu or moves keyboard focus out of it.
+    document.addEventListener("click", function (event) {
+      if (isMenuOpen() && !nav.contains(event.target) && !menuBtn.contains(event.target)) setMenu(false);
+    });
+    function closeIfFocusLeft(event) {
+      var next = event.relatedTarget;
+      if (isMenuOpen() && next && !nav.contains(next) && next !== menuBtn) setMenu(false);
+    }
+    nav.addEventListener("focusout", closeIfFocusLeft);
+    menuBtn.addEventListener("focusout", closeIfFocusLeft);
     // Close the mobile menu when the layout switches to desktop. The breakpoint
     // lives only in CSS: on desktop the menu button is hidden (display: none).
     window.addEventListener("resize", function () {
