@@ -16,8 +16,8 @@
   --text-muted: #a9aec2;           /* 8.3:1 on --bg, 7.2:1 on --surface */
   --accent-1: #a78bfa;             /* violet */
   --accent-2: #60a5fa;             /* blue */
-  --grad-start: #8b5cf6;
-  --grad-end: #3b82f6;
+  --grad-start: #7c3aed;   /* white text 5.7:1 */
+  --grad-end: #2563eb;     /* white text 5.2:1 */
   --accent-grad: linear-gradient(120deg, var(--grad-start) 0%, var(--grad-end) 100%);
   --focus: #c4b5fd;
 
