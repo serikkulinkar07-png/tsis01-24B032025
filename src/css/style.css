@@ -16,7 +16,9 @@
   --text-muted: #a9aec2;           /* 8.3:1 on --bg, 7.2:1 on --surface */
   --accent-1: #a78bfa;             /* violet */
   --accent-2: #60a5fa;             /* blue */
-  --accent-grad: linear-gradient(120deg, #8b5cf6 0%, #3b82f6 100%);
+  --grad-start: #8b5cf6;
+  --grad-end: #3b82f6;
+  --accent-grad: linear-gradient(120deg, var(--grad-start) 0%, var(--grad-end) 100%);
   --focus: #c4b5fd;
 
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
