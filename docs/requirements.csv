@@ -3,7 +3,7 @@ FR-01,FR,,Visitor can switch the language between Kazakh Russian and English on 
 FR-02,FR,,Switching language updates the html lang attribute to kk ru or en and translates the page title and meta description,high,1
 FR-03,FR,,The site remembers the visitor's last chosen language on the next visit,medium,1
 FR-04,FR,,The intro section shows the owner's name a short headline and a short introduction,high,1
-FR-05,FR,,The education section shows KBTU the Information Systems major the current study year and the previous school NSPMS,high,1
+FR-05,FR,,The education section shows KBTU the Information Systems major the current study year and the previous school РФМШ (Republican Physics and Mathematics School),high,1
 FR-06,FR,,The subjects section lists completed subjects with an accurate one-line description of each,high,2
 FR-07,FR,,The activities section shows school activities (robotics competitions volunteering) achievements and interests (swimming chess Turkish TV series),high,1
 FR-08,FR,,The projects section describes the Smart Companion / Smart Truck Kit team project and the owner's role using only confirmed facts,high,2
@@ -11,6 +11,7 @@ FR-09,FR,,The plans section describes future study and career plans toward busin
 FR-10,FR,,The contact section offers professional contact links that do not expose a phone number or address,high,1
 FR-11,FR,,The privacy section states what personal data is published what is omitted and that no data is collected,high,1
 FR-12,FR,,A navigation menu links to every section and collapses into a menu button on small screens,high,1
+FR-13,FR,,The projects section shows photo evidence of the owner's achievements with captions and alt text in kk/ru/en and links to the team's public page,medium,2
 NFR-01,NFR,,Responsiveness: layout works from 375 px to 1920 px wide with no horizontal scrolling,high,1
 NFR-02,NFR,,Accessibility: semantic landmarks one h1 alt text on every image keyboard-operable controls visible focus and WCAG AA text contrast,high,2
 NFR-03,NFR,,Privacy: no phone number home address grades documents or private photos in the site or the repository history,high,1
@@ -26,7 +27,7 @@ AC-02,AC,US-02,"Given any main page, When I select KK, Then the html lang attrib
 US-03,US,FR-03,As a returning visitor I want my language choice remembered so that I do not have to select it again,medium,1
 AC-03,AC,US-03,"Given I selected RU earlier, When I reload or reopen the site, Then it opens in Russian",medium,1
 US-04,US,FR-05,As a recruiter I want to see the owner's education quickly so that I can judge her background,high,1
-AC-04,AC,US-04,"Given the home page, When I open the Education link in the menu, Then I see KBTU, Information Systems, year of study and NSPMS",high,1
+AC-04,AC,US-04,"Given the home page, When I open the Education link in the menu, Then I see KBTU, Information Systems, year of study and the previous school (РФМШ)",high,1
 US-05,US,FR-06,As the course teacher I want to see completed subjects so that I can check the learning portfolio,high,2
 AC-05,AC,US-05,"Given the subjects section, When I read it in any language, Then each subject has a name and a one-line description",high,2
 US-06,US,FR-12,As a mobile visitor I want a compact menu so that I can navigate on a 375 px screen,high,1
@@ -37,3 +38,5 @@ US-08,US,FR-11,As a privacy-conscious visitor I want to know what data the site 
 AC-08,AC,US-08,"Given the privacy section, When I read it, Then it states that no cookies, analytics or forms collect my data",high,1
 US-09,US,FR-08,As a classmate I want to read about the owner's projects so that I can see her skills,high,2
 AC-09,AC,US-09,"Given the projects section, When I read the Smart Companion card, Then I see the problem, the idea and the owner's role without invented technologies",high,2
+US-10,US,FR-13,As a recruiter I want to see photo evidence of the owner's achievements so that I can trust her claims,medium,2
+AC-10,AC,US-10,"Given the projects section on any screen size, When I scroll to the photos, Then I see the prototype and team photos with captions in my language and a working HTTPS link to the team Instagram page",medium,2

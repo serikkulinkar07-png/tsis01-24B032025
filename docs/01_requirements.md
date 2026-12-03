@@ -15,7 +15,7 @@ Requirement IDs are stable and listed in full in [requirements.csv](requirements
 ## User goals
 
 1. Read the whole site in Kazakh, Russian or English and switch language from any main page.
-2. See education (KBTU, major, previous school NSPMS) and completed subjects in under a minute.
+2. See education (KBTU, major, previous school РФМШ) and completed subjects in under a minute.
 3. Understand activities, achievements, projects and future plans.
 4. Contact the owner without the owner exposing private data.
 5. Use the site comfortably on a 375 px phone and on a desktop.
@@ -76,6 +76,7 @@ Priority: high = must have for grading, medium = should have, low = could have.
 | Owner photo with alt text (optional, if the owner provides one) | FR-04 | medium | 2 |
 | Subtle animations respecting reduced-motion | NFR-07 | medium | 2 |
 | Accessibility, performance and cross-browser fixes after testing | NFR-02, NFR-05, NFR-08 | high | 2 |
+| Achievement evidence: 3 photos from the team Instagram + link to the team page (added after the owner offered real evidence) | FR-13 | medium | 2 |
 | Agentic review fixes, final deploy, tag v1.0 | all | high | 2 |
 | Additional language (e.g. Turkish) | — | low | not planned |
 

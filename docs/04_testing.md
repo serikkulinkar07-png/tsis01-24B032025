@@ -1,6 +1,6 @@
 # Testing, security and quality
 
-Traceability table (every AC → test → result): [tests.csv](tests.csv) — 23 executed tests. T-09 failed on 4 Dec (D-02) and is kept as a historical record; its re-test T-22 passes. All defects are now fixed.
+Traceability table (every AC → test → result): [tests.csv](tests.csv) — 27 executed tests (T-24 … T-27 added in exchange 06 for D-04 and the new gallery, FR-13 / AC-10). T-09 failed on 4 Dec (D-02) and is kept as a historical record; its re-test T-22 passes. All defects are now fixed.
 All automated results are reproducible with the commands below; logs and screenshots are in [evidence/tests/](evidence/tests/).
 
 ## Automated checks
@@ -40,6 +40,7 @@ _Not done yet._ To be filled in with the real answers from the testers (no resul
 | --- | --- | --- | --- | --- | --- | --- |
 | D-01 | T-11 contrast check | White text on the violet→blue gradient (active language button, "Contact me") had 3.68:1 at the blue end — below WCAG AA 4.5:1 | Medium | Darker gradient `#7c3aed → #2563eb` (min 5.17:1); favicon updated to match | `b953332` | Fixed, re-tested |
 | D-02 | T-09 content check | Project card did not state the problem the Smart Companion / Smart Truck Kit project addresses (AC-09) | Low | Owner provided the facts (problem, solution, result, role); card rewritten in kk/ru/en with Problem / Solution / Result rows; Moscow trip now described as a prize for the project | `938cd96` | Fixed, re-tested (T-22) |
+| D-04 | Owner review | Previous school written as "NSPMS"; correct name is РФМШ (Republican Physics and Mathematics School) | Low | School name became an i18n key in kk/ru/en; docs and wireframes corrected; test ac04 updated | `14b5b97` | Fixed, re-tested (T-24) |
 | D-03 | Owner review | Programming Principles described as "Python/C++"; the owner studied Java and C++ | Low | Description corrected in kk/ru/en | `772ed85` | Fixed, re-tested (T-23) |
 | — | Test script | First keyboard check measured the skip link while it was still sliding in (top −60 px) and failed | — | Test waits 400 ms for the transition; not a site defect | `test:` commit | Test corrected |
 

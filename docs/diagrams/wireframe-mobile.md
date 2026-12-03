@@ -21,7 +21,7 @@
 +-----------------------------+
 | Education                   |
 | [ KBTU card        ]        |
-| [ NSPMS card       ]        |
+| [ РФМШ card        ]        |
 +-----------------------------+
 | Subjects (1 column)         |
 | [card] [card] ...           |

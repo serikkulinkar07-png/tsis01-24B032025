@@ -42,10 +42,10 @@ Page skeleton (landmarks for NFR-02):
 | --- | --- | --- |
 | `<header>` (sticky) | Initials logo, `<nav>` with 8 links, language group, menu button | FR-01, FR-12, NFR-07 |
 | `<main>` → `<section data-section="intro">` | `h1` name, headline, intro, photo or initials badge | FR-04 |
-| `<section data-section="education">` | KBTU and NSPMS cards | FR-05 |
+| `<section data-section="education">` | KBTU and РФМШ cards | FR-05 |
 | `<section data-section="subjects">` | Subject cards (name + one line) | FR-06 |
 | `<section data-section="activities">` | Three groups: activities, achievements, interests | FR-07 |
-| `<section data-section="projects">` | Smart Companion / Smart Truck Kit card | FR-08 |
+| `<section data-section="projects">` | Smart Companion / Smart Truck Kit card (problem, solution, result, role) + evidence gallery (3 `<figure>`, lazy-loaded) + team Instagram link | FR-08, FR-13 |
 | `<section data-section="plans">` | Three-step timeline | FR-09 |
 | `<section data-section="contact">` | Email / GitHub / LinkedIn buttons | FR-10 |
 | `<section data-section="privacy">` | Privacy statement | FR-11 |

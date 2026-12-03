@@ -80,7 +80,7 @@
     "detail": {
       "has_role": true,
       "states_problem": true,
-      "text": "04 | Projects |  | Team work I took part in. |  | SCHOOL TEAM PROJECT · TRANSPORTATION |  | Smart Companion / Smart Truck Kit |  | A transportation-related project that I worked on with my school team. |  | PROBLEM | Long-haul truck drivers on long trips are at high risk of falling asleep at the wheel. | SOLUTION | A wristband that reads the driver's pulse and is connected to a car aroma diffuser. When the pulse changes, it sends a signal, and the diffuser releases invigorating aroma oils (for example, with caffeine) to help the driver stay alert. | RESULT | Our team built a working prototype, presented it many times and won prizes, including a trip to Moscow and a cash prize. |  | My role | The idea and the design."
+      "text": "04 | Projects |  | Team work I took part in. |  | SCHOOL TEAM PROJECT · TRANSPORTATION |  | Smart Companion / Smart Truck Kit |  | A transportation-related project that I worked on with my school team. |  | PROBLEM | Long-haul truck drivers on long trips are at high risk of falling asleep at the wheel. | SOLUTION | A wristband that reads the driver's pulse and is connected to a car aroma diffuser. When the pulse changes, it sends a signal, and the diffuser releases invigorating aroma oils (for example, with caffeine) to help the driver stay alert. | RESULT | Our team built a working prototype, presented it many times and won prizes, including a trip to Moscow and a cash prize. |  | My role | The idea and the design. |  | Photos from the competition | Our working prototype at the competition. | Team Robotix_fm at FIRST LEGO League Kazakhstan 2022. | My team member card from the Robotix_fm page (school years). |  | Team Instagram — more photos and posts"
     }
   },
   "keyboard_desktop": {
@@ -163,8 +163,8 @@
   "page_weight": {
     "pass": true,
     "detail": {
-      "bytes": 94588,
-      "requests": 5
+      "bytes": 177422,
+      "requests": 8
     }
   }
 }

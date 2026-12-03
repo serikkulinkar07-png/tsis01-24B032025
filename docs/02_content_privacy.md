@@ -12,7 +12,7 @@ Every text block exists in all three languages in one dictionary file (`src/js/i
 | Header / navigation | Site name, 8 menu labels, language buttons, menu button label | Owner | yes | yes | yes | ready |
 | Page metadata | `<title>`, meta description | Owner | yes | yes | yes | ready |
 | `intro` | Name, headline "Technology meets Business", short introduction, button to Education | Owner | yes | yes | yes | ready |
-| `education` | KBTU, Information Systems, 3rd year; previous school NSPMS | Owner | yes | yes | yes | ready |
+| `education` | KBTU, Information Systems, 3rd year; previous school РФМШ (Republican Physics and Mathematics School; written as "NSPMS" by mistake before D-04) | Owner | yes | yes | yes | ready |
 | `subjects` | 6 completed subjects with one-line descriptions (Programming Principles — Java and C++, Databases, Web Development, Discrete Mathematics, IELTS preparation, Kazakh Language) | Owner | yes | yes | yes | ready |
 | `activities` | Robotics and team competitions, volunteering, teamwork, team trip to Moscow; achievements (robotics results, one-year study-abroad preparation opportunity); interests (swimming, chess, Turkish TV series) | Owner | yes | yes | yes | ready (Moscow trip = prize for the Smart Companion project; competition names not published) |
 | `projects` | Smart Companion / Smart Truck Kit card: problem, solution (pulse-reading wristband + car aroma diffuser), result (working prototype, prizes), owner's role (idea and design) | Owner | yes | yes | yes | ready — teammates not named |
@@ -27,6 +27,7 @@ Every text block exists in all three languages in one dictionary file (`src/js/i
 | --- | --- | --- | --- | --- |
 | Owner portrait (hero) | Photo provided by the owner; cropped, resized, EXIF removed | Inkar Serikkul | Owner's own photo, published with her consent | ready |
 | Initials badge "IS" (fallback for no photo) | Created in CSS for this project | Inkar Serikkul | Original work, same license as the site | ready |
+| Evidence photos: prototype, team at FIRST LEGO League Kazakhstan 2022, owner's team-member portrait (`img/evidence/`) | Team Instagram https://www.instagram.com/robotix_fm/ (cropped, no Instagram interface, EXIF removed) | Team Robotix_fm (photographer unknown) | Published with the team's permission | ready |
 | Section and contact icons | Inline SVG drawn for this project (simple geometric shapes) | Inkar Serikkul | Original work | ready |
 | Brand icons (GitHub, LinkedIn) if used | Will be listed in LICENSES.md with source and license before use | Respective trademark owners | Trademark use only to link to the profile | planned |
 | Favicon | Inline SVG with initials, created for this project | Inkar Serikkul | Original work | ready |
@@ -39,7 +40,7 @@ Every text block exists in all three languages in one dictionary file (`src/js/i
 | --- | --- | --- |
 | Full name (Inkar Serikkul) | public | Needed to identify the site owner |
 | University (KBTU), major (Information Systems), year of study | public | Required content |
-| Previous school (NSPMS) | public | Required content; school name only, no years or class |
+| Previous school (РФМШ) | public | Required content; school name only, no years or class |
 | Completed subjects (names and descriptions) | public | Required content; **without grades** |
 | Grades, GPA, transcripts | omitted | Explicitly forbidden by the Guide |
 | Student ID (24B032025) | private | Appears only in the repository name and submission files, as the course requires; not shown on the site |
@@ -53,14 +54,15 @@ Every text block exists in all three languages in one dictionary file (`src/js/i
 | Home address, city district, date of birth | omitted | Forbidden / unnecessary |
 | Certificates, documents, ID scans | omitted | Forbidden by the Guide |
 | Personal photo | public only if the owner provides and approves one | Optional; no photos of other people |
-| Family members, friends, teammates' names | omitted | No permission collected |
+| Family members, friends, teammates' names | omitted | Not needed; captions say "team Robotix_fm" only |
+| Teammates' faces in the team photo | public (one photo) | Teammates gave permission to publish the team photo (4 Dec 2026, confirmed by the owner); names are not given; participant badges are not readable at web size |
 | Login credentials (GitHub, InfinityFree, email) | private | Never stored in the repository |
 
 ## Permissions
 
-- No other person's name, photo or personal data is published, so no third-party permission is needed.
+- One team photo shows teammates; **the teammates allowed it to be published** (asked by the owner on 4 Dec 2026). No other person's name or personal data is published.
 - Teammates in robotics and the Smart Companion / Smart Truck Kit project are mentioned only as "my team", never by name.
-- If a photo is added, it shows only the owner and is taken or owned by the owner; group photos are not used.
+- Photos of the owner: her own portrait (hero) and her team-member portrait from the team page. Certificates and diplomas are not published (documents).
 - The site owner confirms every published fact before release (checked again at the launch review).
 
 ## Risk assessment: oversharing, copyright, false claims, bias, account security
