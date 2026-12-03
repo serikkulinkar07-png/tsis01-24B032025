@@ -1,0 +1,37 @@
+PASS i18n keys identical: kk  — 83 keys; missing=[] extra=[]
+PASS i18n keys identical: ru  — 83 keys; missing=[] extra=[]
+PASS i18n keys identical: en  — 83 keys; missing=[] extra=[]
+PASS meta charset utf-8
+PASS meta viewport
+PASS meaningful <title>  — Inkar Serikkul — Information Systems student at KBTU
+PASS button data-testid=lang-kk visible
+PASS button data-testid=lang-ru visible
+PASS button data-testid=lang-en visible
+PASS data-section=intro
+PASS data-section=education
+PASS data-section=subjects
+PASS data-section=activities
+PASS data-section=projects
+PASS data-section=plans
+PASS data-section=contact
+PASS data-section=privacy
+PASS every <img> has alt  — 1 images; without alt: []
+PASS switch to kk: <html lang>  — kk
+PASS switch to ru: <html lang>  — ru
+PASS switch to en: <html lang>  — en
+PASS texts differ between languages  — {"kk": ["Білім", "Inkar Serikkul — ҚБТУ «Ақпараттық жүйелер» студенті"], "ru": ["Образование", "Inkar Serikkul — студентка «Информационных систем», КБТУ"], "en": ["Education", "Inkar Serikkul — Information Systems student at KBTU"]}
+PASS language remembered after reload (AC-03)
+PASS all in-page anchors exist  — []
+PASS external links use https  — ['https://www.linkedin.com/in/inkar-serikkul-10b0bb454', 'https://github.com/serikkulinkar07-png', 'https://github.com/serikkulinkar07-png/tsis01-24B032025']
+PASS 375px no horizontal scroll (kk)  — scrollWidth=375 clientWidth=375
+PASS 375px no horizontal scroll (ru)  — scrollWidth=375 clientWidth=375
+PASS 375px no horizontal scroll (en)  — scrollWidth=375 clientWidth=375
+PASS 375px language buttons visible
+PASS 375px menu button visible
+PASS menu opens (aria-expanded=true)
+PASS menu link closes menu (AC-06)
+PASS no console errors  — []
+PASS no failed requests / 4xx  — []
+PASS no insecure http:// requests  — []
+
+35/35 checks passed
