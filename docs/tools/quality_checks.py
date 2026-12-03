@@ -37,12 +37,12 @@ CONTRAST_JS = r"""
     return 0.2126*f(c[0]) + 0.7152*f(c[1]) + 0.0722*f(c[2]); };
   const ratio = (a, b) => { const l1 = lum(a), l2 = lum(b); return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05); };
   // Gradient grounds are approximated by their lightest / both end colours (worst case is reported).
+  const root = getComputedStyle(document.documentElement);
   const gradientGround = el => {
-    const root = getComputedStyle(document.documentElement);
     if (el.matches('.btn-primary, .lang-btn[aria-pressed="true"], .brand-mark'))
       return [hex(root.getPropertyValue('--grad-start').trim()), hex(root.getPropertyValue('--grad-end').trim())];
-    if (el.matches('.card, .project')) return [hex('#161924')];
-    if (el === document.body || el === document.documentElement) return [hex('#0b0c11')];
+    if (el.matches('.card, .project, .contact-link')) return [hex(root.getPropertyValue('--surface').trim())];
+    if (el === document.body || el === document.documentElement) return [hex(root.getPropertyValue('--bg').trim())];
     return null;
   };
   const grounds = el => {
@@ -53,7 +53,7 @@ CONTRAST_JS = r"""
       const bg = parse(getComputedStyle(n).backgroundColor);
       if (bg && bg[3] > 0) { if (bg[3] >= 1) return [layers.reduceRight((acc, l) => blend(l, acc), bg)]; layers.push(bg); }
     }
-    return [layers.reduceRight((acc, l) => blend(l, acc), hex('#0b0c11'))];
+    return [layers.reduceRight((acc, l) => blend(l, acc), hex(root.getPropertyValue('--bg').trim()))];
   };
   const targets = [
     ['body text (hero lead)', '.hero-lead'], ['muted text (section lead)', '.section-lead'],
@@ -64,17 +64,25 @@ CONTRAST_JS = r"""
     ['dot list item', '.dot-list li'], ['interest chip', '.chip-list li'], ['timeline label', '.timeline-label'],
     ['timeline text', '.timeline p'], ['contact kind', '.contact-kind'], ['contact value', '.contact-value'],
     ['privacy text', '.section-privacy .card p'], ['footer text', '.site-footer p'], ['footer link', '.site-footer a'],
-    ['section number', '.section-num']
+    ['section number', '.section-num'],
+    ['project fact label', '.project-facts dt'], ['project fact text', '.project-facts dd'],
+    ['project role label', '.project-role strong'], ['gallery caption', '.evidence-item figcaption'],
+    ['gallery link', '.gallery-link a'], ['gallery title', '.gallery-title'],
+    ['hero title (light end of gradient)', '.hero-title']
   ];
   return targets.map(([name, sel]) => {
-    const el = document.querySelector(sel); if (!el) return {name, sel, missing: true};
-    const cs = getComputedStyle(el); const fg = parse(cs.color);
+    const els = [...document.querySelectorAll(sel)]; if (!els.length) return {name, sel, missing: true};
+    return els.map(el => measure(name, sel, el)).sort((a, b) => a.ratio - b.ratio)[0];
+  });
+  function measure(name, sel, el) {
+    const cs = getComputedStyle(el);
+    const fg = el.matches('.hero-title') ? hex('#93c5fd') : parse(cs.color);  // gradient text: darkest stop
     const size = parseFloat(cs.fontSize); const bold = parseInt(cs.fontWeight) >= 700;
     const large = size >= 24 || (bold && size >= 18.66);
     const rs = grounds(el).map(b => ratio(blend(fg, b), b));
     const worst = Math.min(...rs);
     return {name, sel, color: cs.color, fontSize: size, large, ratio: Math.round(worst*100)/100, need: large ? 3 : 4.5};
-  });
+  }
 }
 """
 
@@ -125,11 +133,20 @@ def main():
             page.get_by_test_id(f"lang-{lang}").click()
             issues = page.evaluate(A11Y_JS)
             record(f"a11y_rules_{lang}", not issues, issues or "no rule violations (16 rules)")
+        contrast, low = [], []
+        page.evaluate("document.querySelectorAll('.reveal').forEach(e => e.classList.add('is-visible'))")
+        for lang in ["en", "ru", "kk"]:
+            page.get_by_test_id(f"lang-{lang}").click()
+            page.wait_for_timeout(800)  # let colour and reveal transitions finish
+            rows = page.evaluate(CONTRAST_JS)
+            for r in rows:
+                r["lang"] = lang
+            contrast += rows
+            low += [c for c in rows if not c.get("missing") and c["ratio"] < c["need"]]
         page.get_by_test_id("lang-en").click()
-        page.wait_for_timeout(400)  # let colour transitions finish
-        contrast = page.evaluate(CONTRAST_JS)
-        low = [c for c in contrast if not c.get("missing") and c["ratio"] < c["need"]]
-        record("contrast_wcag_aa", not low, {"checked": len(contrast), "below": low, "min": min(c["ratio"] for c in contrast if not c.get("missing"))})
+        missing = [c["sel"] for c in contrast if c.get("missing")]
+        record("contrast_wcag_aa", not low and not missing, {"checked": len(contrast), "below": low, "missing": missing,
+               "min": min(c["ratio"] for c in contrast if not c.get("missing"))})
         (out / "contrast.json").write_text(json.dumps(contrast, indent=2), encoding="utf-8")
 
         # 2. Content per acceptance criterion
