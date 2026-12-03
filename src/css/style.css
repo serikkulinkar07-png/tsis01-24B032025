@@ -394,7 +394,6 @@ main:focus { outline: none; }
 }
 
 .project {
-  border-image: none;
   background:
     linear-gradient(180deg, var(--surface) 0%, var(--bg-soft) 100%) padding-box,
     var(--accent-grad) border-box;
