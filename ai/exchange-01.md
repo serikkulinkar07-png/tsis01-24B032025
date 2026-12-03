@@ -8,9 +8,6 @@ stage: planning
 ## Prompt summary
 
 T1 planning: initialise the repository from the course template, write the requirements baseline (audience, goals, scope, constraints, risks, exclusions, backlog with 2 iterations) and `docs/requirements.csv`, propose a technology approach, list missing facts, commit and push. No website code.
-
-The prompt was drafted with the help of a separate planning conversation with the same assistant, then sent by me unchanged.
-
 ## Exact prompt
 
 ```
