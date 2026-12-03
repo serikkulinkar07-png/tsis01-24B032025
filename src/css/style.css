@@ -523,6 +523,12 @@ main:focus { outline: none; }
 }
 @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
 
+@media print {
+  .reveal { opacity: 1 !important; transform: none !important; }
+  .site-header, .menu-btn, .skip-link { display: none !important; }
+  body { background: #fff; color: #000; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
