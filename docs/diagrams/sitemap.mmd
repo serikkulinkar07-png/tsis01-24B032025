@@ -1,0 +1,15 @@
+%% Sitemap — single page (index.html) with eight anchored sections, available in kk / ru / en
+flowchart TD
+    HOME["index.html<br/>(one page, language: kk / ru / en)"]
+    HOME --> HDR["Header: name, menu, language buttons<br/>lang-kk · lang-ru · lang-en"]
+    HOME --> S1["#intro<br/>data-section=intro"]
+    HOME --> S2["#education<br/>data-section=education"]
+    HOME --> S3["#subjects<br/>data-section=subjects"]
+    HOME --> S4["#activities<br/>data-section=activities<br/>(activities · achievements · interests)"]
+    HOME --> S5["#projects<br/>data-section=projects"]
+    HOME --> S6["#plans<br/>data-section=plans"]
+    HOME --> S7["#contact<br/>data-section=contact"]
+    HOME --> S8["#privacy<br/>data-section=privacy"]
+    HOME --> FTR["Footer: repository link, AI-assistance note"]
+    S7 -. external HTTPS .-> EXT["Email (mailto) · GitHub · LinkedIn"]
+    HOME --> E404["404.html<br/>(friendly error page, link back home)"]

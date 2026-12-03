@@ -1,0 +1,21 @@
+%% Component diagram — static site deployed as-is from src/ to InfinityFree htdocs
+flowchart LR
+    subgraph Hosting["InfinityFree (HTTPS, free subdomain)"]
+        direction LR
+        subgraph SRC["src/ = htdocs"]
+            HTML["index.html<br/>semantic structure,<br/>data-section, data-i18n keys,<br/>data-testid buttons"]
+            CSS["css/style.css<br/>theme variables, layout,<br/>responsive rules, animations"]
+            MAIN["js/main.js<br/>LanguageSwitcher · MobileMenu ·<br/>ScrollReveal · ActiveNav"]
+            I18N["js/i18n.js<br/>TRANSLATIONS { kk, ru, en }"]
+            IMG["img/<br/>owner photo (optional),<br/>favicon.svg"]
+            E404["404.html"]
+            HT[".htaccess<br/>force HTTPS, 404 page"]
+        end
+    end
+    Browser(("Visitor's browser")) -->|HTTPS GET| HTML
+    HTML --> CSS
+    HTML --> MAIN
+    HTML --> IMG
+    MAIN -->|reads| I18N
+    MAIN -->|get/set key lang| LS[("localStorage")]
+    HTML -.->|external links| EXT["GitHub · LinkedIn · mailto"]

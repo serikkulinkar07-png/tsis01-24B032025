@@ -1,0 +1,29 @@
+%% Sequence diagram — language switching (FR-01, FR-02, FR-03 / AC-01, AC-02, AC-03)
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser (index.html)
+    participant M as main.js
+    participant D as i18n.js (dictionary)
+    participant S as localStorage
+
+    V->>B: Open site
+    B->>M: DOMContentLoaded
+    M->>S: getItem("lang")
+    alt saved language exists
+        S-->>M: "ru"
+    else nothing saved
+        M->>B: read navigator.language
+        B-->>M: e.g. "kk-KZ" → "kk" (fallback "en")
+    end
+    M->>D: get strings for language
+    D-->>M: key → text map
+    M->>B: fill every [data-i18n] element, set <html lang>, <title>, meta description
+    M->>B: mark active button (aria-pressed=true)
+
+    V->>B: Click data-testid="lang-kk"
+    B->>M: click event
+    M->>D: get strings for "kk"
+    D-->>M: key → text map
+    M->>B: update texts, <html lang="kk">, title
+    M->>S: setItem("lang", "kk")
+    Note over M,S: try/catch — if storage is blocked,<br/>the switch still works for this visit
