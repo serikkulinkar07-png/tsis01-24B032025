@@ -56,3 +56,32 @@ def attach_monitors(page, errors, failed, insecure):
     page.on("requestfailed", lambda r: failed.append(r.url))
     page.on("response", lambda r: r.status >= 400 and failed.append(f"{r.status} {r.url}"))
     page.on("request", lambda r: r.url.startswith("http://") and "127.0.0.1" not in r.url and insecure.append(r.url))
+
+
+def static_asset_problems():
+    """Every local src/srcset/href in the HTML and url() in the CSS must exist under src/; no http:// anywhere (F-03)."""
+    problems = []
+    for name in ("index.html", "404.html", "css/style.css"):
+        path = SRC / name
+        text = path.read_text(encoding="utf-8")
+        refs = re.findall(r'(?:src|href)="([^"#][^"]*)"', text) + re.findall(r'srcset="([^"]+)"', text) + re.findall(r"url\(['\"]?([^'\")]+)", text)
+        for ref in refs:
+            ref = ref.split()[0]
+            if ref.startswith(("https://", "mailto:", "data:")):
+                continue
+            if ref.startswith("http://"):
+                problems.append(f"{name}: insecure {ref}")
+                continue
+            target = (SRC / ref.lstrip("/")) if ref.startswith("/") else (path.parent / ref)
+            if not target.resolve().exists():
+                problems.append(f"{name}: missing {ref}")
+        if "http://" in re.sub(r'xmlns="http://www\.w3\.org/2000/svg"', "", text):
+            problems.append(f"{name}: contains http://")
+    return problems
+
+
+LOAD_ALL_IMAGES_JS = """async () => {
+  document.querySelectorAll('img[loading=lazy]').forEach(i => i.loading = 'eager');
+  await Promise.all([...document.images].map(i => i.complete ? null : new Promise(r => { i.onload = i.onerror = r; })));
+  return [...document.images].map(i => ({src: i.currentSrc.split('/').slice(-2).join('/'), ok: i.complete && i.naturalWidth > 0}));
+}"""

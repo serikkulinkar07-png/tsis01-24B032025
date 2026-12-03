@@ -18,7 +18,8 @@ from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
-from site_utils import LANGS, OVERFLOW_JS, SECTIONS, attach_monitors, load_translations, serve_src
+from site_utils import (LANGS, LOAD_ALL_IMAGES_JS, OVERFLOW_JS, SECTIONS, attach_monitors, load_translations,
+                        serve_src, static_asset_problems)
 
 results = []
 
@@ -52,6 +53,8 @@ def main():
         httpd, url = serve_src()
 
     dictionary_keys()
+    problems = static_asset_problems()
+    check("every local file referenced in HTML/CSS exists; no http://", not problems, problems or "all references resolve")
 
     with sync_playwright() as p:
         browser = p.chromium.launch()
@@ -73,6 +76,8 @@ def main():
         no_alt = [imgs.nth(i).get_attribute("src") for i in range(imgs.count())
                   if not (imgs.nth(i).get_attribute("alt") or "").strip()]
         check("every <img> has alt", not no_alt, f"{imgs.count()} images; without alt: {no_alt}")
+        loaded = page.evaluate(LOAD_ALL_IMAGES_JS)
+        check("every image (incl. lazy gallery) loads", loaded and all(i["ok"] for i in loaded), loaded)
 
         texts = {}
         for lang in LANGS:
