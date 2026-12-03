@@ -46,7 +46,7 @@ In scope (iteration 1 and 2):
 
 | ID | Risk | Likelihood | Impact | Mitigation |
 | --- | --- | --- | --- | --- |
-| RK-01 | Kazakh translation is inaccurate | Medium | High | Owner reviews every Kazakh string; terms kept consistent in one dictionary. **4 Dec 2026: owner reviewed the Kazakh text of the first version and found no errors.** Strings added later (project card, ach3, a4, s1_desc in exchange 05) need a second owner review. |
+| RK-01 | Kazakh translation is inaccurate | Medium | High | Owner reviews every Kazakh string; terms kept consistent in one dictionary. **4 Dec 2026: owner reviewed the Kazakh text of the first version and found no errors.** **Second review on 4 Dec 2026:** the owner also checked the strings added in exchanges 05–06 (project card, achievements, photo captions, school name) — no errors. |
 | RK-02 | Personal data overshared in a public repo | Medium | High | Privacy classification in T2; secret / PII scan before every push |
 | RK-03 | InfinityFree free SSL or upload delay near the deadline | Medium | High | Deploy a first version early (iteration 1) and re-check HTTPS |
 | RK-04 | AI generates fabricated facts | High | High | Prompts list only confirmed facts; every generated text reviewed by the owner |
