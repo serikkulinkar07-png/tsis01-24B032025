@@ -117,7 +117,7 @@ window.TRANSLATIONS = {
     "footer.ai": "Built with AI assistance (Claude) and reviewed by me.",
     "footer.source": "Source code on GitHub",
     "footer.top": "Back to top",
-    "common.new_tab": "(opens in a new tab)"
+    "common.new_tab": " (opens in a new tab)"
   },
 
   ru: {
@@ -231,7 +231,7 @@ window.TRANSLATIONS = {
     "footer.ai": "Сделано с помощью ИИ (Claude) и проверено мной.",
     "footer.source": "Исходный код на GitHub",
     "footer.top": "Наверх",
-    "common.new_tab": "(откроется в новой вкладке)"
+    "common.new_tab": " (откроется в новой вкладке)"
   },
 
   kk: {
@@ -345,6 +345,6 @@ window.TRANSLATIONS = {
     "footer.ai": "ЖИ (Claude) көмегімен жасалды және өзім тексердім.",
     "footer.source": "GitHub-тағы бастапқы код",
     "footer.top": "Жоғарыға",
-    "common.new_tab": "(жаңа қойындыда ашылады)"
+    "common.new_tab": " (жаңа қойындыда ашылады)"
   }
 };

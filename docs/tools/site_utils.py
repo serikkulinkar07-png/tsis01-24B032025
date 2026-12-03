@@ -96,7 +96,7 @@ def html_i18n_problems():
     for key, inner in re.findall(r'data-i18n="([^"]+)"[^>]*>([^<]*)<', text):
         if key not in en:
             problems.append(f"missing key {key}")
-        elif htmlmod.unescape(inner).strip() != en[key]:
+        elif htmlmod.unescape(inner).strip() != en[key].strip():
             problems.append(f"HTML text differs from en for {key}")
     for attr in re.findall(r'data-i18n-attr="([^"]+)"', text):
         for pair in attr.split(";"):
