@@ -76,11 +76,11 @@
     }
   },
   "ac09_project_card": {
-    "pass": false,
+    "pass": true,
     "detail": {
       "has_role": true,
-      "states_problem": false,
-      "text": "04 | Projects |  | Team work I took part in. |  | SCHOOL TEAM PROJECT · TRANSPORTATION |  | Smart Companion / Smart Truck Kit |  | A transportation-related project that I worked on with my school team. |  | My role | The idea and the design."
+      "states_problem": true,
+      "text": "04 | Projects |  | Team work I took part in. |  | SCHOOL TEAM PROJECT · TRANSPORTATION |  | Smart Companion / Smart Truck Kit |  | A transportation-related project that I worked on with my school team. |  | PROBLEM | Long-haul truck drivers on long trips are at high risk of falling asleep at the wheel. | SOLUTION | A wristband that reads the driver's pulse and is connected to a car aroma diffuser. When the pulse changes, it sends a signal, and the diffuser releases invigorating aroma oils (for example, with caffeine) to help the driver stay alert. | RESULT | Our team built a working prototype, presented it many times and won prizes, including a trip to Moscow and a cash prize. |  | My role | The idea and the design."
     }
   },
   "keyboard_desktop": {
@@ -163,7 +163,7 @@
   "page_weight": {
     "pass": true,
     "detail": {
-      "bytes": 89821,
+      "bytes": 94588,
       "requests": 5
     }
   }

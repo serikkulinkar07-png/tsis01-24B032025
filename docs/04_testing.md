@@ -1,6 +1,6 @@
 # Testing, security and quality
 
-Traceability table (every AC → test → result): [tests.csv](tests.csv) — 21 executed tests, 20 PASS, 1 FAIL (open defect D-02).
+Traceability table (every AC → test → result): [tests.csv](tests.csv) — 23 executed tests. T-09 failed on 4 Dec (D-02) and is kept as a historical record; its re-test T-22 passes. All defects are now fixed.
 All automated results are reproducible with the commands below; logs and screenshots are in [evidence/tests/](evidence/tests/).
 
 ## Automated checks
@@ -10,7 +10,7 @@ Environment: Playwright for Python with **Chromium 158** (desktop 1366 px and mo
 | Tool | Command | What it checks | Result |
 | --- | --- | --- | --- |
 | `docs/tools/check_site.py` | `python3 docs/tools/check_site.py [URL]` | Grader markers (`lang-*`, `menu`, 8 `data-section`), meta tags, `<html lang>` switching, remembered language, anchors, HTTPS links, 375 px overflow in 3 languages, menu, console errors, failed/insecure requests, dictionary key parity | **35/35 PASS** ([log](evidence/tests/check_site-local.log)) |
-| `docs/tools/quality_checks.py` | `python3 docs/tools/quality_checks.py [URL]` | Offline accessibility rules (16), WCAG contrast (22 pairs), untranslated strings, AC content checks, keyboard (skip link, tab order, focus, Escape), widths 320/768/1024/1920, reduced motion, no-JS fallback, blocked storage, 404 page, page weight | **20/21 PASS** — remaining FAIL is D-02 ([log](evidence/tests/quality_checks-local.log), [json](evidence/tests/quality-results-after-fix.json)) |
+| `docs/tools/quality_checks.py` | `python3 docs/tools/quality_checks.py [URL]` | Offline accessibility rules (16), WCAG contrast (22 pairs), untranslated strings, AC content checks, keyboard (skip link, tab order, focus, Escape), widths 320/768/1024/1920, reduced motion, no-JS fallback, blocked storage, 404 page, page weight | 19/21 at first run → 20/21 after D-01 → **21/21 PASS** after D-02 ([log](evidence/tests/quality_checks-local.log), [json](evidence/tests/quality-results-after-fix.json)) |
 | Security scan (shell, git history) | see [security-scan.txt](evidence/tests/security-scan.txt) | Credentials, phone numbers, env files, third-party hosts, `http://`, `noopener`, EXIF | **PASS** (matches reviewed: SVG coordinates and XML namespace only) |
 
 ### Not available / not run
@@ -39,7 +39,8 @@ _Not done yet._ To be filled in with the real answers from the testers (no resul
 | ID | Found by | Description | Severity | Fix | Commit | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | D-01 | T-11 contrast check | White text on the violet→blue gradient (active language button, "Contact me") had 3.68:1 at the blue end — below WCAG AA 4.5:1 | Medium | Darker gradient `#7c3aed → #2563eb` (min 5.17:1); favicon updated to match | `b953332` | Fixed, re-tested |
-| D-02 | T-09 content check | Project card does not state the problem the Smart Companion / Smart Truck Kit project addresses (AC-09) | Low | Needs a one-sentence description from the owner; will not be invented | — | Open |
+| D-02 | T-09 content check | Project card did not state the problem the Smart Companion / Smart Truck Kit project addresses (AC-09) | Low | Owner provided the facts (problem, solution, result, role); card rewritten in kk/ru/en with Problem / Solution / Result rows; Moscow trip now described as a prize for the project | `938cd96` | Fixed, re-tested (T-22) |
+| D-03 | Owner review | Programming Principles described as "Python/C++"; the owner studied Java and C++ | Low | Description corrected in kk/ru/en | `772ed85` | Fixed, re-tested (T-23) |
 | — | Test script | First keyboard check measured the skip link while it was still sliding in (top −60 px) and failed | — | Test waits 400 ms for the transition; not a site defect | `test:` commit | Test corrected |
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup

@@ -13,11 +13,11 @@ Every text block exists in all three languages in one dictionary file (`src/js/i
 | Page metadata | `<title>`, meta description | Owner | yes | yes | yes | ready |
 | `intro` | Name, headline "Technology meets Business", short introduction, button to Education | Owner | yes | yes | yes | ready |
 | `education` | KBTU, Information Systems, 3rd year; previous school NSPMS | Owner | yes | yes | yes | ready |
-| `subjects` | 5–8 completed subjects with one-line descriptions | Owner | yes | yes | yes | needs input |
-| `activities` | Robotics and team competitions, volunteering, teamwork, team trip to Moscow; achievements (robotics results, one-year study-abroad preparation opportunity); interests (swimming, chess, Turkish TV series) | Owner | yes | yes | yes | ready (names of competitions: needs input) |
-| `projects` | Smart Companion / Smart Truck Kit card: problem, idea, owner's role | Owner | yes | yes | yes | needs input |
+| `subjects` | 6 completed subjects with one-line descriptions (Programming Principles — Java and C++, Databases, Web Development, Discrete Mathematics, IELTS preparation, Kazakh Language) | Owner | yes | yes | yes | ready |
+| `activities` | Robotics and team competitions, volunteering, teamwork, team trip to Moscow; achievements (robotics results, one-year study-abroad preparation opportunity); interests (swimming, chess, Turkish TV series) | Owner | yes | yes | yes | ready (Moscow trip = prize for the Smart Companion project; competition names not published) |
+| `projects` | Smart Companion / Smart Truck Kit card: problem, solution (pulse-reading wristband + car aroma diffuser), result (working prototype, prizes), owner's role (idea and design) | Owner | yes | yes | yes | ready — teammates not named |
 | `plans` | Continue IT education; move toward Business Analysis and business-oriented technology roles | Owner | yes | yes | yes | ready |
-| `contact` | Short invitation text, contact links | Owner | yes | yes | yes | needs input (which links) |
+| `contact` | Short invitation text, email, LinkedIn, GitHub | Owner | yes | yes | yes | ready |
 | `privacy` | Privacy statement: what is published, what is omitted, no cookies / analytics / forms; language choice stored only in the visitor's browser | Owner | yes | yes | yes | ready |
 | Footer | Copyright line, "built with AI assistance" note, link to repository | Owner | yes | yes | yes | ready |
 
@@ -25,7 +25,7 @@ Every text block exists in all three languages in one dictionary file (`src/js/i
 
 | Item | Source | Owner | License | Status |
 | --- | --- | --- | --- | --- |
-| Owner portrait (optional, hero) | Photo provided by the owner | Inkar Serikkul | Owner's own photo, published with her consent | planned (only if provided) |
+| Owner portrait (hero) | Photo provided by the owner; cropped, resized, EXIF removed | Inkar Serikkul | Owner's own photo, published with her consent | ready |
 | Initials badge "IS" (fallback for no photo) | Created in CSS for this project | Inkar Serikkul | Original work, same license as the site | ready |
 | Section and contact icons | Inline SVG drawn for this project (simple geometric shapes) | Inkar Serikkul | Original work | ready |
 | Brand icons (GitHub, LinkedIn) if used | Will be listed in LICENSES.md with source and license before use | Respective trademark owners | Trademark use only to link to the profile | planned |
@@ -44,10 +44,10 @@ Every text block exists in all three languages in one dictionary file (`src/js/i
 | Grades, GPA, transcripts | omitted | Explicitly forbidden by the Guide |
 | Student ID (24B032025) | private | Appears only in the repository name and submission files, as the course requires; not shown on the site |
 | Activities, achievements, interests (as listed in the inventory) | public | Required content; stated without exaggeration |
-| Names of specific competitions or results | public only if the owner confirms them | Avoid false claims |
+| Names of specific competitions, prize amounts | omitted | Not provided; only "a trip to Moscow and a cash prize" is stated, as confirmed by the owner |
 | Moscow trip | public (general mention: team trip) | No dates, travel details or other people |
 | Study-abroad preparation opportunity | public (general description); program name only if the owner confirms | Avoid exposing selection or financial details |
-| Professional email (university address preferred) | public | Contact route; no personal phone |
+| Email (owner chose her personal Gmail address) | public | Contact route; spam risk accepted by the owner (PR-06); no phone |
 | GitHub / LinkedIn profile | public, if the owner confirms | Professional links |
 | Phone number | omitted | Forbidden by the Guide |
 | Home address, city district, date of birth | omitted | Forbidden / unnecessary |

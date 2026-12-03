@@ -1,6 +1,6 @@
-PASS i18n keys identical: kk  — 83 keys; missing=[] extra=[]
-PASS i18n keys identical: ru  — 83 keys; missing=[] extra=[]
-PASS i18n keys identical: en  — 83 keys; missing=[] extra=[]
+PASS i18n keys identical: kk  — 90 keys; missing=[] extra=[]
+PASS i18n keys identical: ru  — 90 keys; missing=[] extra=[]
+PASS i18n keys identical: en  — 90 keys; missing=[] extra=[]
 PASS meta charset utf-8
 PASS meta viewport
 PASS meaningful <title>  — Inkar Serikkul — Information Systems student at KBTU
