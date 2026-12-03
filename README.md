@@ -33,6 +33,7 @@ python3 docs/tools/check_site.py                       # serves ./src locally
 python3 docs/tools/check_site.py https://<site-url>/   # checks the deployed site
 python3 docs/tools/check_site.py --shots docs/evidence/screens   # + screenshots
 python3 docs/tools/quality_checks.py                   # accessibility, contrast, keyboard, failure modes
+python3 docs/tools/compare_screens.py OLD_SRC_DIR       # pixel comparison of two versions (refactoring)
 
 # render diagrams (needs @mermaid-js/mermaid-cli)
 mmdc -i docs/diagrams/component.mmd -o docs/diagrams/component.svg
@@ -50,7 +51,7 @@ docs/
   01_requirements.md … 08_checkpoints.md   requirements.csv  tests.csv
   diagrams/   Mermaid sources (.mmd), renders, wireframes
   evidence/   screenshots, initial prompt and first output
-  tools/check_site.py   automated checks
+  tools/          check_site.py, quality_checks.py, compare_screens.py, site_utils.py
 ai/exchange-NN.md    AI exchanges (exact prompts and complete responses)
 submission/          report, AI evidence, demo, presentation
 ```
