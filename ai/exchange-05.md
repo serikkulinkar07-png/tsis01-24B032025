@@ -3,7 +3,7 @@ id: 5
 date:
 tool:
 model:
-stage: refactoring
+stage: debugging
 ---
 ## Prompt summary
 

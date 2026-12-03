@@ -3,7 +3,7 @@ id: 4
 date:
 tool:
 model:
-stage: debugging
+stage: testing
 ---
 ## Prompt summary
 
