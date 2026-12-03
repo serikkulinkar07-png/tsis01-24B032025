@@ -14,6 +14,7 @@ Instructions for any AI coding agent (or person) changing this repository.
 | --- | --- |
 | Local preview | `cd src && python3 -m http.server 8000` |
 | All automated checks | `python3 docs/tools/check_site.py` (exit code 0 = all pass) |
+| Quality checks (a11y, contrast, keyboard, failure modes) | `python3 docs/tools/quality_checks.py [URL]` |
 | Check deployed site | `python3 docs/tools/check_site.py https://<site-url>/` |
 | Screenshots | `python3 docs/tools/check_site.py --shots <dir>` |
 | Render a diagram | `mmdc -i docs/diagrams/<name>.mmd -o docs/diagrams/<name>.svg` |

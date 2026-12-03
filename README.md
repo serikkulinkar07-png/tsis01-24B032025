@@ -32,6 +32,7 @@ cd src && python3 -m http.server 8000      # open http://localhost:8000
 python3 docs/tools/check_site.py                       # serves ./src locally
 python3 docs/tools/check_site.py https://<site-url>/   # checks the deployed site
 python3 docs/tools/check_site.py --shots docs/evidence/screens   # + screenshots
+python3 docs/tools/quality_checks.py                   # accessibility, contrast, keyboard, failure modes
 
 # render diagrams (needs @mermaid-js/mermaid-cli)
 mmdc -i docs/diagrams/component.mmd -o docs/diagrams/component.svg

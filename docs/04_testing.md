@@ -1,10 +1,55 @@
 # Testing, security and quality
 
+Traceability table (every AC → test → result): [tests.csv](tests.csv) — 21 executed tests, 20 PASS, 1 FAIL (open defect D-02).
+All automated results are reproducible with the commands below; logs and screenshots are in [evidence/tests/](evidence/tests/).
+
 ## Automated checks
+
+Environment: Playwright for Python with **Chromium 158** (desktop 1366 px and mobile emulation 320–1920 px), local static server serving `src/`. Run on 4 December 2026.
+
+| Tool | Command | What it checks | Result |
+| --- | --- | --- | --- |
+| `docs/tools/check_site.py` | `python3 docs/tools/check_site.py [URL]` | Grader markers (`lang-*`, `menu`, 8 `data-section`), meta tags, `<html lang>` switching, remembered language, anchors, HTTPS links, 375 px overflow in 3 languages, menu, console errors, failed/insecure requests, dictionary key parity | **35/35 PASS** ([log](evidence/tests/check_site-local.log)) |
+| `docs/tools/quality_checks.py` | `python3 docs/tools/quality_checks.py [URL]` | Offline accessibility rules (16), WCAG contrast (22 pairs), untranslated strings, AC content checks, keyboard (skip link, tab order, focus, Escape), widths 320/768/1024/1920, reduced motion, no-JS fallback, blocked storage, 404 page, page weight | **20/21 PASS** — remaining FAIL is D-02 ([log](evidence/tests/quality_checks-local.log), [json](evidence/tests/quality-results-after-fix.json)) |
+| Security scan (shell, git history) | see [security-scan.txt](evidence/tests/security-scan.txt) | Credentials, phone numbers, env files, third-party hosts, `http://`, `noopener`, EXIF | **PASS** (matches reviewed: SVG coordinates and XML namespace only) |
+
+### Not available / not run
+
+| Check | Why | Plan |
+| --- | --- | --- |
+| axe-core | Not installed and the build environment has no network to install it | Replaced by the 16-rule offline audit; can be run later in the browser (e.g. axe DevTools) on the deployed site |
+| Firefox and WebKit (Safari) engines | Playwright browsers for them are not installed in the environment | Manual testing on real devices (Safari on iPhone, Chrome/Firefox) — see manual testing |
+| Lighthouse score (NFR-05) | Not installed | Run in Chrome DevTools on the deployed site; page weight already measured (89.7 KB) |
+| Tests on the deployed site, `.htaccess` (HTTPS redirect, ErrorDocument) | InfinityFree control panel outage (HL-01) — files not uploaded yet | Run `check_site.py https://inkar-serikkul.freepage.cc/` after upload |
 
 ## Manual user testing
 
+Plan: Inkar and at least one other person follow [manual-test-sheet.md](manual-test-sheet.md) (tasks M-01 … M-10, mapped to AC-01 … AC-09) on their own devices, preferably on the deployed site and including one phone and one non-Chrome browser.
+
+### Results
+
+_Not done yet._ To be filled in with the real answers from the testers (no results are invented here).
+
+| Tester | Device / browser | Tasks passed | Problems observed |
+| --- | --- | --- | --- |
+| | | | |
+
 ## Defects and corrections
+
+| ID | Found by | Description | Severity | Fix | Commit | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| D-01 | T-11 contrast check | White text on the violet→blue gradient (active language button, "Contact me") had 3.68:1 at the blue end — below WCAG AA 4.5:1 | Medium | Darker gradient `#7c3aed → #2563eb` (min 5.17:1); favicon updated to match | `b953332` | Fixed, re-tested |
+| D-02 | T-09 content check | Project card does not state the problem the Smart Companion / Smart Truck Kit project addresses (AC-09) | Low | Needs a one-sentence description from the owner; will not be invented | — | Open |
+| — | Test script | First keyboard check measured the skip link while it was still sliding in (top −60 px) and failed | — | Test waits 400 ms for the transition; not a site defect | `test:` commit | Test corrected |
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
 
+| Area | Status | Evidence |
+| --- | --- | --- |
+| HTTPS | All links and assets are HTTPS or same-origin; `.htaccess` redirects http → https; InfinityFree free SSL must be issued for the subdomain | T-20, `src/.htaccess`; on-host check pending (HL-01) |
+| Input validation | The site has **no forms or user input** (design decision D-03), so there is nothing to validate on the server; the only stored value (`lang`) is checked against the whitelist `kk/ru/en` before use | `src/js/main.js` `detectInitialLang()` / `setLanguage()` |
+| Secret handling | No secrets exist in the project; hosting and GitHub passwords are never written to the repo; full history scanned | T-20, [security-scan.txt](evidence/tests/security-scan.txt) |
+| Authentication | None — the site is fully public and contains only public data (see 02_content_privacy.md), so there is no cosmetic login | 01_requirements.md exclusions |
+| Security headers | `X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options`, `Permissions-Policy` in `.htaccess` (applied only if the host allows `mod_headers`) | `src/.htaccess`; on-host check pending |
+| Graceful failure | Works without JavaScript (English content), with blocked storage, with reduced motion; friendly 404 page; missing dictionary key falls back to English | T-14 … T-17 |
+| Backup of source | Public GitHub repository (every change committed), deployed copy on InfinityFree, local copy on the owner's computer; release tag `v1.0` planned | git history |
