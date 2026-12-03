@@ -19,7 +19,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 from site_utils import (LANGS, LOAD_ALL_IMAGES_JS, OVERFLOW_JS, SECTIONS, attach_monitors, load_translations,
-                        serve_src, static_asset_problems)
+                        serve_src, static_asset_problems, html_i18n_problems)
 
 results = []
 
@@ -53,6 +53,8 @@ def main():
         httpd, url = serve_src()
 
     dictionary_keys()
+    i18n_problems = html_i18n_problems()
+    check("HTML i18n keys exist and default text equals English", not i18n_problems, i18n_problems or "all keys and texts match")
     problems = static_asset_problems()
     check("every local file referenced in HTML/CSS exists; no http://", not problems, problems or "all references resolve")
 

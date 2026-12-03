@@ -85,3 +85,22 @@ LOAD_ALL_IMAGES_JS = """async () => {
   await Promise.all([...document.images].map(i => i.complete ? null : new Promise(r => { i.onload = i.onerror = r; })));
   return [...document.images].map(i => ({src: i.currentSrc.split('/').slice(-2).join('/'), ok: i.complete && i.naturalWidth > 0}));
 }"""
+
+
+def html_i18n_problems():
+    """Keys used in index.html must exist in the dictionary, and the HTML default text must equal the English text (F-18)."""
+    import html as htmlmod
+    en = load_translations()["en"]
+    text = (SRC / "index.html").read_text(encoding="utf-8")
+    problems = []
+    for key, inner in re.findall(r'data-i18n="([^"]+)"[^>]*>([^<]*)<', text):
+        if key not in en:
+            problems.append(f"missing key {key}")
+        elif htmlmod.unescape(inner).strip() != en[key]:
+            problems.append(f"HTML text differs from en for {key}")
+    for attr in re.findall(r'data-i18n-attr="([^"]+)"', text):
+        for pair in attr.split(";"):
+            key = pair.split(":")[1]
+            if key not in en:
+                problems.append(f"missing attr key {key}")
+    return problems
