@@ -20,6 +20,10 @@ Options -Indexes
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set X-Frame-Options "DENY"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  # Everything is same-origin: no inline scripts/styles, no third-party resources.
+  Header always set Content-Security-Policy "default-src 'self'; img-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'"
+  # HSTS is intentionally NOT set yet: it will be added only after HTTPS is confirmed
+  # on the InfinityFree subdomain (HSTS without a working certificate locks visitors out).
 </IfModule>
 
 # Correct UTF-8 for text files
