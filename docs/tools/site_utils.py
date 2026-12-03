@@ -13,14 +13,14 @@ LANGS = ["kk", "ru", "en"]
 SECTIONS = ["intro", "education", "subjects", "activities", "projects", "plans", "contact", "privacy"]
 
 
-def serve_src():
-    """Serve ./src on a free local port. Returns (server, base_url); call server.shutdown() when done."""
+def serve_src(directory=SRC):
+    """Serve a folder (default ./src) on a free local port. Returns (server, base_url); call server.shutdown()."""
     class Quiet(http.server.SimpleHTTPRequestHandler):
         def log_message(self, *args):
             pass
 
     socketserver.TCPServer.allow_reuse_address = True
-    httpd = socketserver.TCPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(SRC)))
+    httpd = socketserver.TCPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(directory)))
     threading.Thread(target=httpd.serve_forever, daemon=True).start()
     return httpd, f"http://127.0.0.1:{httpd.server_address[1]}/"
 

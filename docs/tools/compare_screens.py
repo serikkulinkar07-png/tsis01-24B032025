@@ -8,30 +8,20 @@ Example (compare with an older commit):
 Renders 1366 px and 375 px in EN and KK with reduced motion, waits until every image is loaded
 and decoded, then reports IDENTICAL or the bounding box of differing pixels.
 """
-import functools
-import http.server
-import socketserver
 import sys
 import tempfile
-import threading
 from pathlib import Path
 
 from PIL import Image, ImageChops
 from playwright.sync_api import sync_playwright
 
-from site_utils import SRC
+from site_utils import SRC, serve_src
 
 VIEWS = [(1366, "en"), (1366, "kk"), (375, "en"), (375, "kk")]
 
 
 def shoot(root, out):
-    class Quiet(http.server.SimpleHTTPRequestHandler):
-        def log_message(self, *a):
-            pass
-    socketserver.TCPServer.allow_reuse_address = True
-    httpd = socketserver.TCPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(root)))
-    threading.Thread(target=httpd.serve_forever, daemon=True).start()
-    url = f"http://127.0.0.1:{httpd.server_address[1]}/"
+    httpd, url = serve_src(root)
     with sync_playwright() as p:
         browser = p.chromium.launch()
         for width, lang in VIEWS:
