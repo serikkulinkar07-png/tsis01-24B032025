@@ -1,0 +1,189 @@
+{
+  "a11y_rules_en": {
+    "pass": true,
+    "detail": "no rule violations (16 rules)"
+  },
+  "a11y_rules_ru": {
+    "pass": true,
+    "detail": "no rule violations (16 rules)"
+  },
+  "a11y_rules_kk": {
+    "pass": true,
+    "detail": "no rule violations (16 rules)"
+  },
+  "contrast_wcag_aa": {
+    "pass": false,
+    "detail": {
+      "checked": 22,
+      "below": [
+        {
+          "name": "lang button active",
+          "sel": ".lang-btn[aria-pressed=\"true\"]",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": 12.8,
+          "large": false,
+          "ratio": 3.68,
+          "need": 4.5
+        },
+        {
+          "name": "primary button",
+          "sel": ".btn-primary",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": 15.68,
+          "large": false,
+          "ratio": 3.68,
+          "need": 4.5
+        }
+      ],
+      "min": 3.68
+    }
+  },
+  "ac01_russian_texts": {
+    "pass": true,
+    "detail": "Обо мне | Образование | Предметы | Активности | Проекты | Планы | Контакты | Приватность"
+  },
+  "ac02_kk_lang_title": {
+    "pass": true,
+    "detail": "Inkar Serikkul — ҚБТУ «Ақпараттық жүйелер» студенті"
+  },
+  "no_untranslated_kk": {
+    "pass": true,
+    "detail": {
+      "same_as_en": [],
+      "identical_by_design": []
+    }
+  },
+  "no_untranslated_ru": {
+    "pass": true,
+    "detail": {
+      "same_as_en": [],
+      "identical_by_design": []
+    }
+  },
+  "ac04_education_link": {
+    "pass": true,
+    "detail": "01 | Education |  | Where I study now and where I come from. |  | UNIVERSITY · NOW |  | Kazakh-British Technical University (KBTU) |  | Major: Information Systems. Third-year student. |  | PREVIOUS SC"
+  },
+  "ac05_subjects": {
+    "pass": true,
+    "detail": {
+      "en": 6,
+      "ru": 6,
+      "kk": 6
+    }
+  },
+  "ac07_contact_safe": {
+    "pass": true,
+    "detail": {
+      "links": [
+        "mailto:serikkul.inkar07@gmail.com",
+        "https://www.linkedin.com/in/inkar-serikkul-10b0bb454",
+        "https://github.com/serikkulinkar07-png"
+      ],
+      "phone_like": []
+    }
+  },
+  "ac08_privacy_statement": {
+    "pass": true,
+    "detail": {
+      "statement_ok": {
+        "en": true,
+        "ru": true,
+        "kk": true
+      },
+      "cookies_set": []
+    }
+  },
+  "ac09_project_card": {
+    "pass": false,
+    "detail": {
+      "has_role": true,
+      "states_problem": false,
+      "text": "04 | Projects |  | Team work I took part in. |  | SCHOOL TEAM PROJECT · TRANSPORTATION |  | Smart Companion / Smart Truck Kit |  | A transportation-related project that I worked on with my school team. |  | My role | The idea and the design."
+    }
+  },
+  "keyboard_desktop": {
+    "pass": true,
+    "detail": {
+      "first_tab": [
+        "skip-link",
+        12
+      ],
+      "skip_to_main": true,
+      "tab_order": [
+        "#main",
+        "#intro",
+        "#intro",
+        "#education",
+        "#subjects",
+        "#activities",
+        "#projects",
+        "#plans",
+        "#contact",
+        "#privacy",
+        "lang-kk",
+        "lang-ru",
+        "lang-en",
+        "#contact"
+      ],
+      "focus_outline": "solid"
+    }
+  },
+  "keyboard_menu_escape": {
+    "pass": true,
+    "detail": {
+      "opened": "true",
+      "after_escape": "false"
+    }
+  },
+  "no_overflow_other_widths": {
+    "pass": true,
+    "detail": {
+      "320-kk": true,
+      "320-ru": true,
+      "320-en": true,
+      "768-kk": true,
+      "768-ru": true,
+      "768-en": true,
+      "1024-kk": true,
+      "1024-ru": true,
+      "1024-en": true,
+      "1920-kk": true,
+      "1920-ru": true,
+      "1920-en": true
+    }
+  },
+  "reduced_motion": {
+    "pass": true,
+    "detail": {
+      "reveal_ready": false,
+      "opacity": "1",
+      "scroll_behavior": "auto"
+    }
+  },
+  "no_js_fallback": {
+    "pass": true,
+    "detail": "English content visible without JavaScript"
+  },
+  "storage_blocked": {
+    "pass": true,
+    "detail": {
+      "page_errors": []
+    }
+  },
+  "page_404": {
+    "pass": true,
+    "detail": {
+      "404_page": true,
+      "missing_url_status": 404,
+      "note": "ErrorDocument mapping in .htaccess needs Apache — checked after deployment"
+    }
+  },
+  "page_weight": {
+    "pass": true,
+    "detail": {
+      "bytes": 89769,
+      "requests": 5
+    }
+  }
+}
