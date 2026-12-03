@@ -1,0 +1,15 @@
+# Exchange 07 — visual regression check of the refactoring (4 Dec 2026)
+# old = src/ at commit 129857e (before refactoring), new = src/ after R-1, R-2, R-5
+# Chromium 158, reduced motion, all images loaded and decoded before each full-page screenshot
+
+Run 1 (first script, waited only for "networkidle"):
+  differences inside the gallery photos — cause: lazy / async-decoded images not yet painted (script flaw, not a site change)
+Run 2 (waits for img.complete): gallery still differed; same code vs itself also differed → nondeterministic screenshots
+Run 3 (also waits for img.decode()):
+  1366-en (1366, 5537): old vs new IDENTICAL | new vs new IDENTICAL
+  1366-kk (1366, 5666): old vs new IDENTICAL | new vs new IDENTICAL
+  375-en  (375, 8308):  old vs new IDENTICAL | new vs new IDENTICAL
+  375-kk  (375, 8845):  old vs new differs in (181, 16, 189, 51) — 8×35 px at the active KK button edge, max 10/255 on one channel
+Control: old vs old (two runs of the SAME old code) differs in exactly (181, 16, 189, 51); a second old run vs new is IDENTICAL
+Conclusion: the only remaining difference is anti-aliasing noise that also occurs between two runs of unchanged code.
+The refactoring produced no visible change. Script kept as docs/tools/compare_screens.py.
