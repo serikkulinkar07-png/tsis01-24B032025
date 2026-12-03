@@ -43,7 +43,6 @@ html {
 body {
   margin: 0;
   min-width: 320px;
-  overflow-x: hidden;
   background:
     radial-gradient(900px 520px at 85% -10%, rgba(139, 92, 246, 0.16), transparent 60%),
     radial-gradient(700px 480px at -10% 30%, rgba(59, 130, 246, 0.10), transparent 60%),
@@ -208,7 +207,7 @@ main:focus { outline: none; }
 .menu-btn[aria-expanded="true"] .menu-icon::after { transform: translateY(-6px) rotate(-45deg); }
 
 /* 5. Hero ---------------------------------------------------------------- */
-.hero { padding: clamp(3rem, 8vw, 6.5rem) 0 clamp(3.5rem, 7vw, 5.5rem); }
+.hero { overflow-x: clip; /* only the decorative photo glow may extend past the edge */ padding: clamp(3rem, 8vw, 6.5rem) 0 clamp(3.5rem, 7vw, 5.5rem); }
 
 .hero-grid {
   display: grid;
