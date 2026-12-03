@@ -25,7 +25,7 @@ Instructions for any AI coding agent (or person) changing this repository.
 - **Plain HTML + CSS + vanilla JS only.** No frameworks, npm packages, CDNs or external fonts in `src/`.
 - **All visible text lives in `src/js/i18n.js`.** Every element with text has `data-i18n="section.key"`; translated attributes use `data-i18n-attr="attr:key;attr2:key2"`. Add a key to **all three** languages; the English text is also written in `index.html` as the no-JS default.
 - **Grader markers must not change:** `data-testid="lang-kk|lang-ru|lang-en"` (always visible in the header), `data-testid="menu"`, `data-section` = intro, education, subjects, activities, projects, plans, contact, privacy.
-- CSS: use the tokens in `:root`; keep the numbered section order of `style.css`; mobile breakpoints 1080 / 860 / 600 / 360 px. **Breakpoints live only in CSS** — JavaScript reads the layout state from computed styles (e.g. whether the menu button is displayed), never from hard-coded widths.
+- CSS: use the tokens in `:root`; keep the numbered section order of `style.css`; mobile breakpoints 1200 / 860 / 600 / 360 px. **Breakpoints live only in CSS** — JavaScript reads the layout state from computed styles (e.g. whether the menu button is displayed), never from hard-coded widths.
 - Test scripts share helpers in `docs/tools/site_utils.py` (local server, i18n loader); do not copy them into new scripts.
 - Accessibility: one `h1`, `h2` per section, `alt` on every image, visible focus, `aria-*` on interactive controls, respect `prefers-reduced-motion`.
 - Commits: conventional style `type(scope): summary` (`feat`, `fix`, `docs`, `test`, `refactor`, `chore`); one logical change per commit.
