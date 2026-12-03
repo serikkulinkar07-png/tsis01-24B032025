@@ -176,7 +176,8 @@ def main():
         record("ac08_privacy_statement", all(privacy.values()) and not cookies, {"statement_ok": privacy, "cookies_set": cookies})
         page.get_by_test_id("lang-en").click()
         proj = page.locator("[data-section=projects]").inner_text()
-        has_problem = bool(re.search(r"problem|solv|issue", proj, re.I))
+        problem_text = page.locator('[data-i18n="projects.p1_problem"]')
+        has_problem = problem_text.count() == 1 and len(problem_text.inner_text().strip()) > 20
         record("ac09_project_card", "My role" in proj and "idea and the design" in proj and has_problem,
                {"has_role": "My role" in proj, "states_problem": has_problem, "text": proj.replace("\n", " | ")})
 

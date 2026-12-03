@@ -69,7 +69,7 @@ def main():
 
         check("meta charset utf-8", page.locator('meta[charset="utf-8" i]').count() == 1)
         check("meta viewport", page.locator('meta[name="viewport"]').count() == 1)
-        check("meaningful <title>", len(page.title()) > 10, page.title())
+        check("meaningful <title>", "Inkar Serikkul" in page.title() and len(page.title()) > 20, page.title())
         for lang in LANGS:
             check(f"button data-testid=lang-{lang} visible", page.get_by_test_id(f"lang-{lang}").is_visible())
         for s in SECTIONS:
@@ -82,11 +82,16 @@ def main():
         check("every image (incl. lazy gallery) loads", loaded and all(i["ok"] for i in loaded), loaded)
 
         texts = {}
+        dictionary = load_translations()
         for lang in LANGS:
             page.get_by_test_id(f"lang-{lang}").click()
             html_lang = page.evaluate("document.documentElement.lang")
             texts[lang] = (page.locator("#education-title").inner_text(), page.title())
             check(f"switch to {lang}: <html lang>", html_lang == lang, html_lang)
+            check(f"switch to {lang}: <title> = meta.title", page.title() == dictionary[lang]["meta.title"], page.title())
+            wrong = page.evaluate("""(d) => [...document.querySelectorAll('[data-i18n]')]
+                .filter(n => n.textContent !== d[n.dataset.i18n]).map(n => n.dataset.i18n)""", dictionary[lang])
+            check(f"switch to {lang}: every text node shows its {lang} translation", not wrong, wrong or "all nodes match")
             if shots:
                 page.screenshot(path=str(shots / f"desktop-{lang}.png"))
         check("texts differ between languages", len({t[0] for t in texts.values()}) == 3, json.dumps(texts, ensure_ascii=False))
@@ -133,8 +138,10 @@ def main():
         if shots:
             mp.screenshot(path=str(shots / "mobile-menu-open.png"))
         mp.locator("#site-nav a[href='#subjects']").click()
-        mp.wait_for_timeout(800)
+        mp.wait_for_timeout(1000)
         check("menu link closes menu (AC-06)", menu.get_attribute("aria-expanded") == "false")
+        top = mp.evaluate("Math.round(document.getElementById('subjects').getBoundingClientRect().top)")
+        check("menu link scrolls to the section (AC-06)", 0 <= top <= 120, f"#subjects top = {top}px")
         if shots:
             mp.get_by_test_id("lang-en").click()
             mp.evaluate("document.querySelectorAll('.reveal').forEach(e=>e.classList.add('is-visible')); window.scrollTo(0,0)")
