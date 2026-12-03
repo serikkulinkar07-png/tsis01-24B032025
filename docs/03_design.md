@@ -56,7 +56,7 @@ Visual style: dark charcoal background (`#0e0f14`), surface cards (`#171923`), t
 ## Navigation
 
 - Desktop: horizontal menu in the sticky header; smooth scroll to anchors; the link of the section in view is highlighted (`aria-current="true"`).
-- Mobile (< 860 px): the menu collapses behind a button `data-testid="menu"` with `aria-expanded` and `aria-controls`; choosing a link closes the menu (AC-06). `Escape` also closes it.
+- Narrow screens (≤ 1200 px, raised from 1080 px after review finding F-01): the menu collapses behind a button `data-testid="menu"` with `aria-expanded` and `aria-controls`; choosing a link closes the menu (AC-06). `Escape` also closes it.
 - **Language buttons are never hidden inside the mobile menu** — they stay in the header on every width, so the grader and visitors can switch language without opening the menu.
 - A skip link ("Skip to content") is the first focusable element; all controls are reachable by keyboard and have a visible focus ring.
 

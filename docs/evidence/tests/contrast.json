@@ -6,7 +6,8 @@
     "fontSize": 19.2,
     "large": false,
     "ratio": 8.86,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "muted text (section lead)",
@@ -15,7 +16,8 @@
     "fontSize": 17,
     "large": false,
     "ratio": 8.86,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "nav link",
@@ -24,7 +26,8 @@
     "fontSize": 14.72,
     "large": false,
     "ratio": 8.86,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "lang button inactive",
@@ -33,7 +36,8 @@
     "fontSize": 12.8,
     "large": false,
     "ratio": 8.39,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "lang button active",
@@ -42,7 +46,8 @@
     "fontSize": 12.8,
     "large": false,
     "ratio": 5.17,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "primary button",
@@ -51,7 +56,8 @@
     "fontSize": 15.68,
     "large": false,
     "ratio": 5.17,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "ghost button",
@@ -60,7 +66,8 @@
     "fontSize": 15.68,
     "large": false,
     "ratio": 16.85,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "eyebrow",
@@ -69,7 +76,8 @@
     "fontSize": 13.12,
     "large": false,
     "ratio": 11.55,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "hero fact chip",
@@ -78,7 +86,8 @@
     "fontSize": 14.08,
     "large": false,
     "ratio": 16.85,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "card label",
@@ -87,7 +96,8 @@
     "fontSize": 12.8,
     "large": false,
     "ratio": 6.89,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "card heading",
@@ -96,7 +106,8 @@
     "fontSize": 19.2,
     "large": false,
     "ratio": 15.11,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "subject description",
@@ -105,7 +116,8 @@
     "fontSize": 17,
     "large": false,
     "ratio": 7.94,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "dot list item",
@@ -114,7 +126,8 @@
     "fontSize": 17,
     "large": false,
     "ratio": 7.94,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "interest chip",
@@ -123,7 +136,8 @@
     "fontSize": 14.72,
     "large": false,
     "ratio": 10.98,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "timeline label",
@@ -132,7 +146,8 @@
     "fontSize": 13.12,
     "large": false,
     "ratio": 7.18,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "timeline text",
@@ -141,7 +156,8 @@
     "fontSize": 17.6,
     "large": false,
     "ratio": 16.85,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "contact kind",
@@ -150,7 +166,8 @@
     "fontSize": 13.12,
     "large": false,
     "ratio": 7.94,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "contact value",
@@ -159,7 +176,8 @@
     "fontSize": 15.2,
     "large": false,
     "ratio": 15.11,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "privacy text",
@@ -168,7 +186,8 @@
     "fontSize": 17,
     "large": false,
     "ratio": 7.94,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "footer text",
@@ -177,7 +196,8 @@
     "fontSize": 14.4,
     "large": false,
     "ratio": 8.86,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "footer link",
@@ -186,7 +206,8 @@
     "fontSize": 14.4,
     "large": false,
     "ratio": 7.68,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
   },
   {
     "name": "section number",
@@ -195,6 +216,657 @@
     "fontSize": 15.2,
     "large": false,
     "ratio": 7.18,
-    "need": 4.5
+    "need": 4.5,
+    "lang": "en"
+  },
+  {
+    "name": "project fact label",
+    "sel": ".project-facts dt",
+    "color": "rgb(96, 165, 250)",
+    "fontSize": 13.12,
+    "large": false,
+    "ratio": 6.89,
+    "need": 4.5,
+    "lang": "en"
+  },
+  {
+    "name": "project fact text",
+    "sel": ".project-facts dd",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 17,
+    "large": false,
+    "ratio": 7.94,
+    "need": 4.5,
+    "lang": "en"
+  },
+  {
+    "name": "project role label",
+    "sel": ".project-role strong",
+    "color": "rgb(167, 139, 250)",
+    "fontSize": 17,
+    "large": false,
+    "ratio": 6.44,
+    "need": 4.5,
+    "lang": "en"
+  },
+  {
+    "name": "gallery caption",
+    "sel": ".evidence-item figcaption",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 14.72,
+    "large": false,
+    "ratio": 8.86,
+    "need": 4.5,
+    "lang": "en"
+  },
+  {
+    "name": "gallery link",
+    "sel": ".gallery-link a",
+    "color": "rgb(96, 165, 250)",
+    "fontSize": 17,
+    "large": false,
+    "ratio": 7.68,
+    "need": 4.5,
+    "lang": "en"
+  },
+  {
+    "name": "gallery title",
+    "sel": ".gallery-title",
+    "color": "rgb(236, 238, 245)",
+    "fontSize": 19.2,
+    "large": false,
+    "ratio": 16.85,
+    "need": 4.5,
+    "lang": "en"
+  },
+  {
+    "name": "hero title (light end of gradient)",
+    "sel": ".hero-title",
+    "color": "rgba(0, 0, 0, 0)",
+    "fontSize": 73.6,
+    "large": true,
+    "ratio": 10.83,
+    "need": 3,
+    "lang": "en"
+  },
+  {
+    "name": "body text (hero lead)",
+    "sel": ".hero-lead",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 19.2,
+    "large": false,
+    "ratio": 8.86,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "muted text (section lead)",
+    "sel": ".section-lead",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 17,
+    "large": false,
+    "ratio": 8.86,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "nav link",
+    "sel": ".site-nav a:not([aria-current])",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 14.72,
+    "large": false,
+    "ratio": 8.86,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "lang button inactive",
+    "sel": ".lang-btn[aria-pressed=\"false\"]",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 12.8,
+    "large": false,
+    "ratio": 8.39,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "lang button active",
+    "sel": ".lang-btn[aria-pressed=\"true\"]",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": 12.8,
+    "large": false,
+    "ratio": 5.17,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "primary button",
+    "sel": ".btn-primary",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": 15.68,
+    "large": false,
+    "ratio": 5.17,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "ghost button",
+    "sel": ".btn-ghost",
+    "color": "rgb(236, 238, 245)",
+    "fontSize": 15.68,
+    "large": false,
+    "ratio": 16.85,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "eyebrow",
+    "sel": ".eyebrow",
+    "color": "rgb(212, 200, 255)",
+    "fontSize": 13.12,
+    "large": false,
+    "ratio": 11.55,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "hero fact chip",
+    "sel": ".hero-facts li",
+    "color": "rgb(236, 238, 245)",
+    "fontSize": 14.08,
+    "large": false,
+    "ratio": 16.85,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "card label",
+    "sel": ".card-label",
+    "color": "rgb(96, 165, 250)",
+    "fontSize": 12.8,
+    "large": false,
+    "ratio": 6.89,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "card heading",
+    "sel": ".card h3",
+    "color": "rgb(236, 238, 245)",
+    "fontSize": 19.2,
+    "large": false,
+    "ratio": 15.11,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "subject description",
+    "sel": ".subject p",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 17,
+    "large": false,
+    "ratio": 7.94,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "dot list item",
+    "sel": ".dot-list li",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 17,
+    "large": false,
+    "ratio": 7.94,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "interest chip",
+    "sel": ".chip-list li",
+    "color": "rgb(207, 226, 255)",
+    "fontSize": 14.72,
+    "large": false,
+    "ratio": 10.98,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "timeline label",
+    "sel": ".timeline-label",
+    "color": "rgb(167, 139, 250)",
+    "fontSize": 13.12,
+    "large": false,
+    "ratio": 7.18,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "timeline text",
+    "sel": ".timeline p",
+    "color": "rgb(236, 238, 245)",
+    "fontSize": 17.6,
+    "large": false,
+    "ratio": 16.85,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "contact kind",
+    "sel": ".contact-kind",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 13.12,
+    "large": false,
+    "ratio": 7.94,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "contact value",
+    "sel": ".contact-value",
+    "color": "rgb(236, 238, 245)",
+    "fontSize": 15.2,
+    "large": false,
+    "ratio": 15.11,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "privacy text",
+    "sel": ".section-privacy .card p",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 17,
+    "large": false,
+    "ratio": 7.94,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "footer text",
+    "sel": ".site-footer p",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 14.4,
+    "large": false,
+    "ratio": 8.86,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "footer link",
+    "sel": ".site-footer a",
+    "color": "rgb(96, 165, 250)",
+    "fontSize": 14.4,
+    "large": false,
+    "ratio": 7.68,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "section number",
+    "sel": ".section-num",
+    "color": "rgb(167, 139, 250)",
+    "fontSize": 15.2,
+    "large": false,
+    "ratio": 7.18,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "project fact label",
+    "sel": ".project-facts dt",
+    "color": "rgb(96, 165, 250)",
+    "fontSize": 13.12,
+    "large": false,
+    "ratio": 6.89,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "project fact text",
+    "sel": ".project-facts dd",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 17,
+    "large": false,
+    "ratio": 7.94,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "project role label",
+    "sel": ".project-role strong",
+    "color": "rgb(167, 139, 250)",
+    "fontSize": 17,
+    "large": false,
+    "ratio": 6.44,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "gallery caption",
+    "sel": ".evidence-item figcaption",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 14.72,
+    "large": false,
+    "ratio": 8.86,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "gallery link",
+    "sel": ".gallery-link a",
+    "color": "rgb(96, 165, 250)",
+    "fontSize": 17,
+    "large": false,
+    "ratio": 7.68,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "gallery title",
+    "sel": ".gallery-title",
+    "color": "rgb(236, 238, 245)",
+    "fontSize": 19.2,
+    "large": false,
+    "ratio": 16.85,
+    "need": 4.5,
+    "lang": "ru"
+  },
+  {
+    "name": "hero title (light end of gradient)",
+    "sel": ".hero-title",
+    "color": "rgba(0, 0, 0, 0)",
+    "fontSize": 73.6,
+    "large": true,
+    "ratio": 10.83,
+    "need": 3,
+    "lang": "ru"
+  },
+  {
+    "name": "body text (hero lead)",
+    "sel": ".hero-lead",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 19.2,
+    "large": false,
+    "ratio": 8.86,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "muted text (section lead)",
+    "sel": ".section-lead",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 17,
+    "large": false,
+    "ratio": 8.86,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "nav link",
+    "sel": ".site-nav a:not([aria-current])",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 14.72,
+    "large": false,
+    "ratio": 8.86,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "lang button inactive",
+    "sel": ".lang-btn[aria-pressed=\"false\"]",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 12.8,
+    "large": false,
+    "ratio": 8.39,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "lang button active",
+    "sel": ".lang-btn[aria-pressed=\"true\"]",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": 12.8,
+    "large": false,
+    "ratio": 5.17,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "primary button",
+    "sel": ".btn-primary",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": 15.68,
+    "large": false,
+    "ratio": 5.17,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "ghost button",
+    "sel": ".btn-ghost",
+    "color": "rgb(236, 238, 245)",
+    "fontSize": 15.68,
+    "large": false,
+    "ratio": 16.85,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "eyebrow",
+    "sel": ".eyebrow",
+    "color": "rgb(212, 200, 255)",
+    "fontSize": 13.12,
+    "large": false,
+    "ratio": 11.55,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "hero fact chip",
+    "sel": ".hero-facts li",
+    "color": "rgb(236, 238, 245)",
+    "fontSize": 14.08,
+    "large": false,
+    "ratio": 16.85,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "card label",
+    "sel": ".card-label",
+    "color": "rgb(96, 165, 250)",
+    "fontSize": 12.8,
+    "large": false,
+    "ratio": 6.89,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "card heading",
+    "sel": ".card h3",
+    "color": "rgb(236, 238, 245)",
+    "fontSize": 19.2,
+    "large": false,
+    "ratio": 15.11,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "subject description",
+    "sel": ".subject p",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 17,
+    "large": false,
+    "ratio": 7.94,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "dot list item",
+    "sel": ".dot-list li",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 17,
+    "large": false,
+    "ratio": 7.94,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "interest chip",
+    "sel": ".chip-list li",
+    "color": "rgb(207, 226, 255)",
+    "fontSize": 14.72,
+    "large": false,
+    "ratio": 10.98,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "timeline label",
+    "sel": ".timeline-label",
+    "color": "rgb(167, 139, 250)",
+    "fontSize": 13.12,
+    "large": false,
+    "ratio": 7.18,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "timeline text",
+    "sel": ".timeline p",
+    "color": "rgb(236, 238, 245)",
+    "fontSize": 17.6,
+    "large": false,
+    "ratio": 16.85,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "contact kind",
+    "sel": ".contact-kind",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 13.12,
+    "large": false,
+    "ratio": 7.94,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "contact value",
+    "sel": ".contact-value",
+    "color": "rgb(236, 238, 245)",
+    "fontSize": 15.2,
+    "large": false,
+    "ratio": 15.11,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "privacy text",
+    "sel": ".section-privacy .card p",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 17,
+    "large": false,
+    "ratio": 7.94,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "footer text",
+    "sel": ".site-footer p",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 14.4,
+    "large": false,
+    "ratio": 8.86,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "footer link",
+    "sel": ".site-footer a",
+    "color": "rgb(96, 165, 250)",
+    "fontSize": 14.4,
+    "large": false,
+    "ratio": 7.68,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "section number",
+    "sel": ".section-num",
+    "color": "rgb(167, 139, 250)",
+    "fontSize": 15.2,
+    "large": false,
+    "ratio": 7.18,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "project fact label",
+    "sel": ".project-facts dt",
+    "color": "rgb(96, 165, 250)",
+    "fontSize": 13.12,
+    "large": false,
+    "ratio": 6.89,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "project fact text",
+    "sel": ".project-facts dd",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 17,
+    "large": false,
+    "ratio": 7.94,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "project role label",
+    "sel": ".project-role strong",
+    "color": "rgb(167, 139, 250)",
+    "fontSize": 17,
+    "large": false,
+    "ratio": 6.44,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "gallery caption",
+    "sel": ".evidence-item figcaption",
+    "color": "rgb(169, 174, 194)",
+    "fontSize": 14.72,
+    "large": false,
+    "ratio": 8.86,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "gallery link",
+    "sel": ".gallery-link a",
+    "color": "rgb(96, 165, 250)",
+    "fontSize": 17,
+    "large": false,
+    "ratio": 7.68,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "gallery title",
+    "sel": ".gallery-title",
+    "color": "rgb(236, 238, 245)",
+    "fontSize": 19.2,
+    "large": false,
+    "ratio": 16.85,
+    "need": 4.5,
+    "lang": "kk"
+  },
+  {
+    "name": "hero title (light end of gradient)",
+    "sel": ".hero-title",
+    "color": "rgba(0, 0, 0, 0)",
+    "fontSize": 73.6,
+    "large": true,
+    "ratio": 10.83,
+    "need": 3,
+    "lang": "kk"
   }
 ]

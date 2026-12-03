@@ -1,6 +1,8 @@
-PASS i18n keys identical: kk  — 100 keys; missing=[] extra=[]
-PASS i18n keys identical: ru  — 100 keys; missing=[] extra=[]
-PASS i18n keys identical: en  — 100 keys; missing=[] extra=[]
+PASS i18n keys identical: kk  — 101 keys; missing=[] extra=[]
+PASS i18n keys identical: ru  — 101 keys; missing=[] extra=[]
+PASS i18n keys identical: en  — 101 keys; missing=[] extra=[]
+PASS HTML i18n keys exist and default text equals English  — all keys and texts match
+PASS every local file referenced in HTML/CSS exists; no http://  — all references resolve
 PASS meta charset utf-8
 PASS meta viewport
 PASS meaningful <title>  — Inkar Serikkul — Information Systems student at KBTU
@@ -16,22 +18,34 @@ PASS data-section=plans
 PASS data-section=contact
 PASS data-section=privacy
 PASS every <img> has alt  — 4 images; without alt: []
+PASS every image (incl. lazy gallery) loads  — [{'src': 'img/inkar-portrait.webp', 'ok': True}, {'src': 'evidence/prototype.webp', 'ok': True}, {'src': 'evidence/team-fll-2022.webp', 'ok': True}, {'src': 'evidence/portrait-robotix.webp', 'ok': True}]
 PASS switch to kk: <html lang>  — kk
+PASS switch to kk: <title> = meta.title  — Inkar Serikkul — ҚБТУ «Ақпараттық жүйелер» студенті
+PASS switch to kk: every text node shows its kk translation  — all nodes match
 PASS switch to ru: <html lang>  — ru
+PASS switch to ru: <title> = meta.title  — Inkar Serikkul — студентка «Информационных систем», КБТУ
+PASS switch to ru: every text node shows its ru translation  — all nodes match
 PASS switch to en: <html lang>  — en
+PASS switch to en: <title> = meta.title  — Inkar Serikkul — Information Systems student at KBTU
+PASS switch to en: every text node shows its en translation  — all nodes match
 PASS texts differ between languages  — {"kk": ["Білім", "Inkar Serikkul — ҚБТУ «Ақпараттық жүйелер» студенті"], "ru": ["Образование", "Inkar Serikkul — студентка «Информационных систем», КБТУ"], "en": ["Education", "Inkar Serikkul — Information Systems student at KBTU"]}
 PASS language remembered after reload (AC-03)
 PASS all in-page anchors exist  — []
 PASS external links use https  — ['https://www.instagram.com/robotix_fm/', 'https://www.linkedin.com/in/inkar-serikkul-10b0bb454', 'https://github.com/serikkulinkar07-png', 'https://github.com/serikkulinkar07-png/tsis01-24B032025']
-PASS 375px no horizontal scroll (kk)  — scrollWidth=375 clientWidth=375
-PASS 375px no horizontal scroll (ru)  — scrollWidth=375 clientWidth=375
-PASS 375px no horizontal scroll (en)  — scrollWidth=375 clientWidth=375
+PASS 1100px header and page fit in kk/ru/en  — no element past the viewport
+PASS 1150px header and page fit in kk/ru/en  — no element past the viewport
+PASS 1201px header and page fit in kk/ru/en  — no element past the viewport
+PASS 1280px header and page fit in kk/ru/en  — no element past the viewport
+PASS 375px no horizontal scroll (kk)  — {'scrollWidth': 375, 'bodyScroll': 375, 'width': 375, 'outside': []}
+PASS 375px no horizontal scroll (ru)  — {'scrollWidth': 375, 'bodyScroll': 375, 'width': 375, 'outside': []}
+PASS 375px no horizontal scroll (en)  — {'scrollWidth': 375, 'bodyScroll': 375, 'width': 375, 'outside': []}
 PASS 375px language buttons visible
 PASS 375px menu button visible
 PASS menu opens (aria-expanded=true)
 PASS menu link closes menu (AC-06)
+PASS menu link scrolls to the section (AC-06)  — #subjects top = 80px
 PASS no console errors  — []
 PASS no failed requests / 4xx  — []
 PASS no insecure http:// requests  — []
 
-35/35 checks passed
+49/49 checks passed
