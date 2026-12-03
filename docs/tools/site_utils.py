@@ -36,3 +36,23 @@ def load_translations():
             f"src/js/i18n.js is no longer JSON-compatible ({err}). Keep the format: two-space indented "
             '`  en: {`, double-quoted keys and values, no trailing commas, no comments inside the object.'
         ) from err
+
+
+# Real overflow test: works even if a stylesheet hides overflow on <body> (review finding F-02).
+OVERFLOW_JS = """() => {
+  const W = document.documentElement.clientWidth;
+  const out = [...document.querySelectorAll('body *')].filter(e => {
+    const r = e.getBoundingClientRect();
+    return r.width > 0 && r.right > W + 0.5 && getComputedStyle(e).position !== 'fixed' && !e.closest('.hero');
+  }).map(e => e.tagName.toLowerCase() + (e.className ? '.' + String(e.className).split(' ')[0] : ''));
+  return {scrollWidth: document.documentElement.scrollWidth, bodyScroll: document.body.scrollWidth, width: W, outside: out.slice(0, 5)};
+}"""
+
+
+def attach_monitors(page, errors, failed, insecure):
+    """Record console errors, page errors, failed requests, 4xx/5xx and http:// requests (F-13)."""
+    page.on("console", lambda m: m.type == "error" and errors.append(m.text))
+    page.on("pageerror", lambda e: errors.append(str(e)))
+    page.on("requestfailed", lambda r: failed.append(r.url))
+    page.on("response", lambda r: r.status >= 400 and failed.append(f"{r.status} {r.url}"))
+    page.on("request", lambda r: r.url.startswith("http://") and "127.0.0.1" not in r.url and insecure.append(r.url))

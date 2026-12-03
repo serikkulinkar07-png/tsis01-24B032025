@@ -18,7 +18,7 @@ from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
-from site_utils import LANGS, SECTIONS, load_translations, serve_src
+from site_utils import LANGS, OVERFLOW_JS, SECTIONS, attach_monitors, load_translations, serve_src
 
 results = []
 
@@ -58,11 +58,7 @@ def main():
         ctx = browser.new_context(viewport={"width": 1366, "height": 860}, locale="en-US")
         page = ctx.new_page()
         console_errors, failed, insecure = [], [], []
-        page.on("console", lambda m: m.type == "error" and console_errors.append(m.text))
-        page.on("pageerror", lambda e: console_errors.append(str(e)))
-        page.on("requestfailed", lambda r: failed.append(r.url))
-        page.on("response", lambda r: r.status >= 400 and failed.append(f"{r.status} {r.url}"))
-        page.on("request", lambda r: r.url.startswith("http://") and "127.0.0.1" not in r.url and insecure.append(r.url))
+        attach_monitors(page, console_errors, failed, insecure)
 
         page.goto(url, wait_until="networkidle")
 
@@ -101,7 +97,7 @@ def main():
         # Mobile 375 px
         m = browser.new_context(viewport={"width": 375, "height": 780}, is_mobile=True, has_touch=True, locale="en-US")
         mp = m.new_page()
-        mp.on("console", lambda msg: msg.type == "error" and console_errors.append(msg.text))
+        attach_monitors(mp, console_errors, failed, insecure)
         mp.goto(url, wait_until="networkidle")
         for lang in LANGS:
             mp.get_by_test_id(f"lang-{lang}").click()
