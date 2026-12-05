@@ -4,7 +4,7 @@
 
 | Platform | Purpose | URL | HTTPS |
 | --- | --- | --- | --- |
-| InfinityFree (free plan, free subdomain) | Public website | https://inkar-serikkul.freepage.cc | _to be verified after upload_ |
+| InfinityFree (free plan, free subdomain) | Public website | https://inkar-serikkul.freepage.cc | yes — Chrome: "Connection is secure" (5 Dec 2026) |
 | GitHub | Public source repository | https://github.com/serikkulinkar07-png/tsis01-24B032025 | yes |
 
 ## Public URL
@@ -28,13 +28,17 @@ https://inkar-serikkul.freepage.cc — subdomain created on 3 December 2026 (Inf
 | [evidence/deploy-live-ru-desktop.png](evidence/deploy-live-ru-desktop.png) | Live site, desktop, after clicking RU: menu, badge, intro text and buttons in Russian |
 | [evidence/deploy-live-en-desktop.png](evidence/deploy-live-en-desktop.png) | Live site, desktop, after clicking EN: all visible text in English |
 | [evidence/deploy-live-ru-mobile.png](evidence/deploy-live-ru-mobile.png) | Live site on a phone (Safari), Russian: compact header with KK/RU/EN and the menu button, photo above the text, no horizontal scroll |
+| [evidence/deploy-live-ru-mobile-menu.png](evidence/deploy-live-ru-mobile-menu.png) | Phone, Russian: menu opened with ☰ — 8 section links, close button ✕, language switcher still visible |
+| [evidence/deploy-live-https-secure.png](evidence/deploy-live-https-secure.png) | Chrome site info for inkar-serikkul.freepage.cc: "Connection is secure" (HTTPS certificate valid) |
+| [evidence/deploy-live-404.png](evidence/deploy-live-404.png) | `/abc` on the live site shows the custom 404 page (`ErrorDocument` from `.htaccess`) with a link home in 3 languages |
 | [evidence/deploy-live-address-bar.png](evidence/deploy-live-address-bar.png) | Address bar on the live site: `inkar-serikkul.freepage.cc/?i=1#intro` — the `?i=1` parameter is added by InfinityFree's browser check (HL-03) |
 
 ## Checks on hosted site
 
 - 5 Dec 2026: the live site opens on desktop in Kazakh with the menu, language switcher and photo (screenshot above).
 - 5 Dec 2026: language switch KK → RU → EN works on the live site on desktop; the mobile layout (phone, Safari) shows the compact header and stacked intro (screenshots above).
-- Still to do: HTTPS lock check, opened mobile menu, 404 page. The automated `check_site.py` cannot reach the site from the AI's sandbox (outbound proxy blocks the host), so these checks are done manually in the browser.
+- 5 Dec 2026: HTTPS confirmed ("Connection is secure"), the mobile menu opens with all 8 sections, and an unknown path shows the custom 404 page — so `.htaccess` is active on the host.
+- All manual checks on the hosted site passed (T-33 in [tests.csv](tests.csv)). The automated `check_site.py` cannot reach the site from the AI's sandbox (outbound proxy blocks the host), so these checks are done manually in the browser.
 
 _Original plan: run `python3 docs/tools/check_site.py https://inkar-serikkul.freepage.cc/` and manually in all three languages on desktop and mobile._
 

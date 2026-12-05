@@ -20,7 +20,7 @@ Environment: Playwright for Python with **Chromium 158** (desktop 1366 px and mo
 | axe-core | Not installed and the build environment has no network to install it | Replaced by the 16-rule offline audit; can be run later in the browser (e.g. axe DevTools) on the deployed site |
 | Firefox and WebKit (Safari) engines | Playwright browsers for them are not installed in the environment | Manual testing on real devices (Safari on iPhone, Chrome/Firefox) — see manual testing |
 | Lighthouse score (NFR-05) | Not installed | Run in Chrome DevTools on the deployed site; page weight already measured (89.7 KB) |
-| Tests on the deployed site, `.htaccess` (HTTPS redirect, ErrorDocument) | InfinityFree control panel outage (HL-01) — files not uploaded yet | Run `check_site.py https://inkar-serikkul.freepage.cc/` after upload |
+| Automated `check_site.py` against the deployed site | The AI sandbox cannot reach the host (outbound proxy), and the host's browser check (HL-03) blocks clients without JavaScript/cookies | Same checks done manually in Chrome and on a phone on 5 Dec 2026 — T-33, all passed |
 
 ## Manual user testing
 
@@ -52,7 +52,7 @@ Limits: one tester only; device and time per task were not recorded; the site wa
 
 | Area | Status | Evidence |
 | --- | --- | --- |
-| HTTPS | All links and assets are HTTPS or same-origin; `.htaccess` redirects http → https; InfinityFree free SSL must be issued for the subdomain | T-20, `src/.htaccess`; on-host check pending (HL-01) |
+| HTTPS | All links and assets are HTTPS or same-origin; `.htaccess` redirects http → https; free SSL active on the subdomain | T-20, T-33; Chrome "Connection is secure" on the live site |
 | Input validation | The site has **no forms or user input** (design decision D-03), so there is nothing to validate on the server; the only stored value (`lang`) is checked against the whitelist `kk/ru/en` before use | `src/js/main.js` `detectInitialLang()` / `setLanguage()` |
 | Secret handling | No secrets exist in the project; hosting and GitHub passwords are never written to the repo; full history scanned | T-20, [security-scan.txt](evidence/tests/security-scan.txt) |
 | Authentication | None — the site is fully public and contains only public data (see 02_content_privacy.md), so there is no cosmetic login | 01_requirements.md exclusions |
