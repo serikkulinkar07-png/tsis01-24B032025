@@ -17,17 +17,21 @@ https://inkar-serikkul.freepage.cc — subdomain created on 3 December 2026 (Inf
 
 ## Launch date
 
-_Not launched yet._
+5 December 2026 — files uploaded to `htdocs` with the online File Manager (Upload & Unzip of `site-upload.zip`, built from `src/`); the site opened in the browser at 15:23 (UTC+5).
 
 ## Screenshots
 
 | File | What it shows |
 | --- | --- |
 | [evidence/deploy-infinityfree-status-outage.png](evidence/deploy-infinityfree-status-outage.png) | InfinityFree status page: control panel unreachable since 3 Dec 2026 09:51 UTC, still "Down" when checked |
+| [evidence/deploy-live-kk-desktop.png](evidence/deploy-live-kk-desktop.png) | Live site on InfinityFree, desktop, Kazakh (default language): header menu, KK/RU/EN switcher, intro section with photo |
 
 ## Checks on hosted site
 
-_To be done after upload with `python3 docs/tools/check_site.py https://inkar-serikkul.freepage.cc/` and manually in all three languages on desktop and mobile._
+- 5 Dec 2026: the live site opens on desktop in Kazakh with the menu, language switcher and photo (screenshot above).
+- Still to do: HTTPS lock check, RU/EN and mobile checks, 404 page. The automated `check_site.py` cannot reach the site from the AI's sandbox (outbound proxy blocks the host), so these checks are done manually in the browser.
+
+_Original plan: run `python3 docs/tools/check_site.py https://inkar-serikkul.freepage.cc/` and manually in all three languages on desktop and mobile._
 
 ## Hosting limitations
 
