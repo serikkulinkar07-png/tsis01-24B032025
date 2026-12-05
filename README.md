@@ -13,7 +13,7 @@
 
 | | |
 | --- | --- |
-| Website (HTTPS) | _added after deployment to InfinityFree_ |
+| Website (HTTPS) | https://inkar-serikkul.freepage.cc/ |
 | Repository | https://github.com/serikkulinkar07-png/tsis01-24B032025 |
 | Release | tag `v1.0` |
 | AI tool | Claude (claude.ai), model Claude Opus 5.5 |

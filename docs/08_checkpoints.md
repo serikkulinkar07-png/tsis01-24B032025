@@ -16,7 +16,7 @@ No formal approval meeting. Requirements (T1) were written on 4 Dec 2026 after c
 
 ## 02 Design
 
-No formal approval meeting. Design advice requested in C-02 — answer pending.
+No formal approval meeting. Design advice was requested in C-02; the teacher did not comment on the design before the deadline, so the design stayed as documented in `03_design.md`.
 
 ## 03 Prototype
 
@@ -30,8 +30,8 @@ No formal review. Consultation C-01 concerned the first (Bolt) prototype, which 
 
 ## 04 Quality
 
-No checkpoint yet.
+No formal checkpoint. Quality was checked by the automated tests, the independent AI review and the manual test with a friend (`04_testing.md`).
 
 ## 05 Launch
 
-No checkpoint yet. The hosting question in C-02 (InfinityFree outage, HL-01) is waiting for an answer; the decision will be recorded here.
+No formal launch approval. Decision after the teacher's answer to C-02: I followed the FTP help article, logged in to the hosting control panel once, and uploaded `src/` with the File Manager. The site went live on 5 December 2026 and was checked over HTTPS in three languages on desktop and a phone (`06_deployment.md`, T-33).

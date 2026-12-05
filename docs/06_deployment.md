@@ -13,7 +13,7 @@ https://inkar-serikkul.freepage.cc — subdomain created on 3 December 2026 (Inf
 
 ## Release tag
 
-`v1.0` — _to be created after the final checks_.
+`v1.0` — created on GitHub on 5 December 2026 after all checks passed (Releases → v1.0). The commit SHA is given in the submission form.
 
 ## Launch date
 

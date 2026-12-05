@@ -1,0 +1,178 @@
+{
+  "a11y_rules_en": {
+    "pass": true,
+    "detail": "no rule violations (16 rules)"
+  },
+  "a11y_rules_ru": {
+    "pass": true,
+    "detail": "no rule violations (16 rules)"
+  },
+  "a11y_rules_kk": {
+    "pass": true,
+    "detail": "no rule violations (16 rules)"
+  },
+  "contrast_wcag_aa": {
+    "pass": true,
+    "detail": {
+      "checked": 87,
+      "below": [],
+      "missing": [],
+      "min": 5.17
+    }
+  },
+  "ac01_russian_texts": {
+    "pass": true,
+    "detail": "Обо мне | Образование | Предметы | Активности | Проекты | Планы | Контакты | Приватность"
+  },
+  "ac02_kk_lang_title": {
+    "pass": true,
+    "detail": "Inkar Serikkul — ҚБТУ «Ақпараттық жүйелер» студенті"
+  },
+  "no_untranslated_kk": {
+    "pass": true,
+    "detail": {
+      "same_as_en": [],
+      "identical_by_design": []
+    }
+  },
+  "no_untranslated_ru": {
+    "pass": true,
+    "detail": {
+      "same_as_en": [],
+      "identical_by_design": []
+    }
+  },
+  "ac04_education_link": {
+    "pass": true,
+    "detail": {
+      "in_view": true,
+      "kbtu+major+year+school per language": {
+        "en": true,
+        "ru": true,
+        "kk": true
+      }
+    }
+  },
+  "ac05_subjects": {
+    "pass": true,
+    "detail": {
+      "en": 6,
+      "ru": 6,
+      "kk": 6
+    }
+  },
+  "ac07_contact_safe": {
+    "pass": true,
+    "detail": {
+      "links": [
+        "mailto:serikkul.inkar07@gmail.com",
+        "https://www.linkedin.com/in/inkar-serikkul-10b0bb454",
+        "https://github.com/serikkulinkar07-png"
+      ],
+      "phone_like": []
+    }
+  },
+  "ac08_privacy_statement": {
+    "pass": true,
+    "detail": {
+      "statement_ok": {
+        "en": true,
+        "ru": true,
+        "kk": true
+      },
+      "cookies_set": []
+    }
+  },
+  "ac09_project_card": {
+    "pass": true,
+    "detail": {
+      "has_role": true,
+      "states_problem": true,
+      "text": "04 | Projects |  | Team work I took part in. |  | SCHOOL TEAM PROJECT · TRANSPORTATION |  | Smart Companion / Smart Truck Kit |  | A transportation-related project that I worked on with my school team. |  | PROBLEM | Long-haul truck drivers on long trips are at high risk of falling asleep at the wheel. | SOLUTION | A wristband that reads the driver's pulse and is connected to a car aroma diffuser. When the pulse changes, it sends a signal, and the diffuser releases invigorating aroma oils (for example, with caffeine) to help the driver stay alert. | RESULT | Our team built a working prototype, presented it many times and won prizes, including a trip to Moscow and a cash prize. |  | My role | The idea and the design. |  | Photos from the competition | Our working prototype at the competition. | Team Robotix_fm at FIRST LEGO League Kazakhstan 2022. | My team member card from the Robotix_fm page (school years). |  | Team Instagram — more photos and posts | (opens in a new tab)"
+    }
+  },
+  "keyboard_desktop": {
+    "pass": true,
+    "detail": {
+      "first_tab": [
+        "skip-link",
+        12
+      ],
+      "skip_to_main": true,
+      "tab_order": [
+        "#main",
+        "#intro",
+        "#intro",
+        "#education",
+        "#subjects",
+        "#activities",
+        "#projects",
+        "#plans",
+        "#contact",
+        "#privacy",
+        "lang-kk",
+        "lang-ru",
+        "lang-en",
+        "#contact"
+      ],
+      "focus_outline": "solid"
+    }
+  },
+  "keyboard_menu_escape": {
+    "pass": true,
+    "detail": {
+      "opened": "true",
+      "after_escape": "false"
+    }
+  },
+  "no_overflow_other_widths": {
+    "pass": true,
+    "detail": {
+      "320-kk": true,
+      "320-ru": true,
+      "320-en": true,
+      "768-kk": true,
+      "768-ru": true,
+      "768-en": true,
+      "1024-kk": true,
+      "1024-ru": true,
+      "1024-en": true,
+      "1920-kk": true,
+      "1920-ru": true,
+      "1920-en": true
+    }
+  },
+  "reduced_motion": {
+    "pass": true,
+    "detail": {
+      "reveal_ready": false,
+      "opacity": "1",
+      "scroll_behavior": "auto"
+    }
+  },
+  "no_js_fallback": {
+    "pass": true,
+    "detail": "English content visible without JavaScript"
+  },
+  "storage_blocked": {
+    "pass": true,
+    "detail": {
+      "page_errors": []
+    }
+  },
+  "page_404": {
+    "pass": true,
+    "detail": {
+      "404_page": true,
+      "missing_url_status": 404,
+      "note": "ErrorDocument mapping in .htaccess needs Apache — checked after deployment"
+    }
+  },
+  "page_weight": {
+    "pass": true,
+    "detail": {
+      "bytes": 179697,
+      "requests": 8
+    }
+  }
+}
