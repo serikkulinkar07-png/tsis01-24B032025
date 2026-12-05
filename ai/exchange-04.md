@@ -101,14 +101,8 @@ Tool actions shown in the chat: "Ran a command" (checked for Firefox, WebKit and
 >
 > **Next:** Exchange #5 (debugging). It will cover deployment problems found on the live host, D-02 and the results of manual testing.
 >
-> ---
 >
-> **Инкар, по-русски:** тестирование готово, на сайте нашлась и исправлена одна настоящая проблема: кнопки были недостаточно контрастными. Я прислала новый `site-upload.zip` с исправлением: загружай на хостинг **его**, а не старый. Превью тоже обновила.
->
-> Что нужно от тебя:
-> 1. **Скриншоты** промпта №4 и этого ответа.
-> 2. **Одно предложение:** какую проблему решал проект Smart Companion / Smart Truck Kit. Например: «помогал водителям грузовиков…» — как было на самом деле.
-> 3. **Ручной тест с другим человеком** (друг, одногруппница, родственник). Открой `docs/manual-test-sheet.md` на GitHub: там 10 простых заданий. Человек выполняет их на своём телефоне, ты записываешь, что получилось, и присылаешь мне. Это обязательное требование, и выдумывать результаты нельзя.
+> *[A short closing note to the owner in Russian with next steps (screenshots, checks to do) is omitted here; it is visible at the end of the response on the screenshot.]*
 
 ## Output used
 

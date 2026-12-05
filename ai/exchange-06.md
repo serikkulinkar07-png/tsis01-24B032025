@@ -111,11 +111,8 @@ Tool actions shown in the chat: "Read 3 files, ran 4 commands" (measured the scr
 >
 > **Next:** Exchange #7 (refactoring), then #8 (agentic review). After that: deployment, manual test results, and the submission package.
 >
-> ---
 >
-> **Инкар, по-русски:** галерея готова. Посмотри `f13-gallery-en-desktop.png` и `f13-gallery-kk-mobile.png` или открой превью сайта. Я также исправила название школы на РФМШ во всех трёх языках. Проверь, пожалуйста, **новые казахские подписи** к фото и строку про FIRST LEGO League в достижениях. И сделай **скриншоты** промпта №6 и этого ответа.
->
-> Для загрузки на InfinityFree теперь нужен **новый** `site-upload.zip`, в нём уже есть фото.
+> *[A short closing note to the owner in Russian with next steps (screenshots, checks to do) is omitted here; it is visible at the end of the response on the screenshot.]*
 
 ## Output used
 

@@ -94,13 +94,8 @@ Tool actions shown in the chat: "Ran a command" (reproduced the failing check), 
 > - **Exchange #7 (agentic review):** at least 3 accepted, 1 corrected and 1 rejected suggestion.
 > - **Then:** deployment checks once InfinityFree is back, manual test results, and the submission package (report PDF, AI evidence PDF, presentation, `04_Demo.txt`, `02_Source.txt`, tag `v1.0`).
 >
-> ---
 >
-> **Инкар, по-русски:** проект теперь описан полностью, в нём есть Проблема, Решение, Результат и Моя роль, а в предметах исправлено на Java и C++. Две просьбы:
-> 1. **Проверь новый казахский текст** на картинке `d02-project-kk-desktop.png` и скажи «ок» или что поправить. Это требование преподавателя.
-> 2. Сделай **скриншоты** промпта №5 и этого ответа.
->
-> Для хостинга теперь используй **новый** `site-upload.zip`, старые больше не нужны.
+> *[A short closing note to the owner in Russian with next steps (screenshots, checks to do) is omitted here; it is visible at the end of the response on the screenshot.]*
 
 ## Output used
 

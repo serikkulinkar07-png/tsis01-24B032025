@@ -107,14 +107,8 @@ Tool actions shown in the chat: "Read a file, ran 2 commands" (photo crop/resize
 >
 > **Next:** Exchange #4 (testing) builds `tests.csv` with every AC traced, accessibility and contrast checks, and `04_testing.md`. Then deployment.
 >
-> ---
 >
-> **Инкар, по-русски:** сайт готов и уже на GitHub! Посмотри 4 скриншота, которые я прислала: `desktop-full.png`, `desktop-kk.png`, `mobile-ru.png`, `mobile-menu-open.png`. Что сделать сейчас:
-> 1. Сделай скриншоты промпта №3 и этого ответа, это главный «initial prompt».
-> 2. **Прочитай казахский текст** на скриншоте `desktop-kk.png` и скажи, если что-то звучит странно. Это обязательное требование: «Review translations yourself».
-> 3. Если что-то в дизайне не нравится (цвета, расположение), пиши, поправим.
->
-> Одна мелочь для честности: в файле с доказательствами (`initial_prompt_and_output.md`) я одной строкой написала, что была ранняя попытка в Bolt и от неё отказались. Код оттуда не используется. Это нормально и честно, но если хочешь, обсудим.
+> *[A short closing note to the owner in Russian with next steps (screenshots, checks to do) is omitted here; it is visible at the end of the response on the screenshot.]*
 
 ## Output used
 

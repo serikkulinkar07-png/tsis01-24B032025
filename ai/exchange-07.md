@@ -117,9 +117,8 @@ Tool actions shown in the chat: "Listing unused CSS, HTML and translation keys" 
 >
 > **Next:** Exchange #8 (agentic review). The agent reviews the code against requirements, security, accessibility and maintainability; the findings go into the R-table in `05_ai_review.md` with at least 3 accepted, 1 corrected and 1 rejected.
 >
-> ---
 >
-> **Инкар, по-русски:** код почищен, а внешне сайт не изменился, это доказано попиксельным сравнением. Сделай **скриншоты** промпта №7 и этого ответа. Заодно напиши, проверила ли ты **казахские подписи к фото** из прошлого шага. После этого будет последний обмен, №8 (agentic review), и потом сборка отчёта и презентации.
+> *[A short closing note to the owner in Russian with next steps (screenshots, checks to do) is omitted here; it is visible at the end of the response on the screenshot.]*
 
 ## Output used
 

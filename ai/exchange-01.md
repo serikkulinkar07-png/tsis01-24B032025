@@ -123,9 +123,8 @@ Tool actions shown in the chat: "Edited 2 files, ran 3 commands" (copy template 
 >
 > **Next: Exchange #2** will cover T2 and T3: content inventory and privacy classification, sitemap, wireframes, Mermaid UML and design decisions.
 >
-> ---
 >
-> **Инкар, коротко по-русски:** этап T1 готов и уже лежит на твоём GitHub, загляни в репозиторий. Сделай скриншот этого ответа. Дальше пришли мне ответы на пункты из таблицы «Facts still needed», хотя бы группу, предметы и контакты. Тогда я дам промпт №2 (дизайн и приватность).
+> *[A short closing note to the owner in Russian with next steps (screenshots, checks to do) is omitted here; it is visible at the end of the response on the screenshot.]*
 
 ## Output used
 

@@ -81,9 +81,8 @@ Tool actions shown in the chat: "Edited 2 files, shared 3 files, and 6 more step
 >
 > **Next, Exchange #3 (T4 implementation):** build `src/` from this design, with real content where facts are confirmed and clearly visible TODO markers where they are still missing (subjects, project details, contact links).
 >
-> ---
 >
-> **Инкар, по-русски:** T2 и T3 готовы и уже на GitHub. Три диаграммы — `sequence-language.png`, `component.png` и `sitemap.png` — отправила тебе файлами, их можно сразу посмотреть. Сделай скриншоты этого ответа (вместе с промптом №2) и пришли их мне. Скажи, когда будешь готова к промпту №3, там будет уже сам сайт. Если успеешь прислать предметы и контакты, на сайте сразу будет настоящий текст вместо TODO.
+> *[A short closing note to the owner in Russian with next steps (screenshots, checks to do) is omitted here; it is visible at the end of the response on the screenshot.]*
 
 ## Output used
 
