@@ -28,11 +28,13 @@ Plan: Inkar and at least one other person follow [manual-test-sheet.md](manual-t
 
 ### Results
 
-_Not done yet._ To be filled in with the real answers from the testers (no results are invented here).
+Done on 5 December 2026 with one other person, "Tester A" (a friend of the owner). The ten tasks were given as a multiple-choice quiz: each answer had to be found on the site, options A–D. The questions match tasks M-01 … M-10. Tester A sent the answers by messenger: [manual-test-tester-a.png](evidence/manual-test-tester-a.png).
 
 | Tester | Device / browser | Tasks passed | Problems observed |
 | --- | --- | --- | --- |
-| | | | |
+| Tester A | Not recorded | 10 / 10 correct | None reported. Feedback: answering was easy because the site is well structured and clear; the tester learned about the owner's achievements from the site. |
+
+Limits: one tester only; device, time per task and a rating were not recorded; the site was not yet on the public host, so the owner's preview was used. No new defects.
 
 ## Defects and corrections
 
