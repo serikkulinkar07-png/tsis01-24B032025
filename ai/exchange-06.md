@@ -110,9 +110,7 @@ Tool actions shown in the chat: "Read 3 files, ran 4 commands" (measured the scr
 > **Changed files:** `src/index.html`, `src/js/i18n.js`, `src/css/style.css`, `src/img/evidence/*` (6 files), `docs/tools/quality_checks.py`, `docs/requirements.csv`, `docs/tests.csv`, `docs/01_requirements.md`, `docs/02_content_privacy.md`, `docs/03_design.md`, `docs/04_testing.md`, `docs/diagrams/wireframe-*.md`, `LICENSES.md`, `docs/evidence/tests/*`.
 >
 > **Next:** Exchange #7 (refactoring), then #8 (agentic review). After that: deployment, manual test results, and the submission package.
->
->
-> *[A short closing note to the owner in Russian with next steps (screenshots, checks to do) is omitted here; it is visible at the end of the response on the screenshot.]*
+
 
 ## Output used
 

@@ -106,9 +106,7 @@ Tool actions shown in the chat: "Read a file, ran 2 commands" (photo crop/resize
 > | 5 | Manual test with at least one other person | Inkar |
 >
 > **Next:** Exchange #4 (testing) builds `tests.csv` with every AC traced, accessibility and contrast checks, and `04_testing.md`. Then deployment.
->
->
-> *[A short closing note to the owner in Russian with next steps (screenshots, checks to do) is omitted here; it is visible at the end of the response on the screenshot.]*
+
 
 ## Output used
 

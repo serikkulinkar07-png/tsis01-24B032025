@@ -116,9 +116,7 @@ Tool actions shown in the chat: "Listing unused CSS, HTML and translation keys" 
 > The upload zip is rebuilt and the preview is updated. Nothing changed visually, so the previous `site-upload.zip` is also fine.
 >
 > **Next:** Exchange #8 (agentic review). The agent reviews the code against requirements, security, accessibility and maintainability; the findings go into the R-table in `05_ai_review.md` with at least 3 accepted, 1 corrected and 1 rejected.
->
->
-> *[A short closing note to the owner in Russian with next steps (screenshots, checks to do) is omitted here; it is visible at the end of the response on the screenshot.]*
+
 
 ## Output used
 

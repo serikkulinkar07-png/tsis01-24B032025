@@ -122,9 +122,7 @@ Tool actions shown in the chat: "Edited 2 files, ran 3 commands" (copy template 
 > **Not done in this exchange, as instructed:** no website code.
 >
 > **Next: Exchange #2** will cover T2 and T3: content inventory and privacy classification, sitemap, wireframes, Mermaid UML and design decisions.
->
->
-> *[A short closing note to the owner in Russian with next steps (screenshots, checks to do) is omitted here; it is visible at the end of the response on the screenshot.]*
+
 
 ## Output used
 

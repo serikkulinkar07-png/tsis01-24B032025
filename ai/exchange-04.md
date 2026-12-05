@@ -100,9 +100,7 @@ Tool actions shown in the chat: "Ran a command" (checked for Firefox, WebKit and
 > 4. Kazakh text review, confirmation of Python/C++, and the group code.
 >
 > **Next:** Exchange #5 (debugging). It will cover deployment problems found on the live host, D-02 and the results of manual testing.
->
->
-> *[A short closing note to the owner in Russian with next steps (screenshots, checks to do) is omitted here; it is visible at the end of the response on the screenshot.]*
+
 
 ## Output used
 
