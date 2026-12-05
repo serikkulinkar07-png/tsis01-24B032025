@@ -5,7 +5,10 @@ Honest record. The five formal checkpoints from Lesson 14 (requirements, design,
 | # | Date | Type | What happened | Evidence |
 | --- | --- | --- | --- | --- |
 | C-01 | 2–3 Dec 2026 | Consultation (Teams + office hours, in person) | After Bolt ran out of free tokens I asked the teacher for help in Teams (sent the "You're out of tokens" screenshot) and asked to come to his office hours; he agreed and sent his office-hours schedule. I then talked to him in person. | [checkpoint-consultation-1.png](evidence/checkpoint-consultation-1.png) |
-| C-02 | 4 Dec 2026 | Question in Teams (hosting + design) | I reported the InfinityFree control panel outage (status screenshot attached), asked whether points would be lost if it is not fixed before the deadline, and asked for design advice. | [checkpoint-consultation-2.png](evidence/checkpoint-consultation-2.png) — **answer pending** |
+| C-02 | 4 Dec 2026 | Question in Teams (hosting + design) | I reported the InfinityFree control panel outage (status screenshot attached), asked whether points would be lost if it is not fixed before the deadline, and asked for design advice. | [checkpoint-consultation-2.png](evidence/checkpoint-consultation-2.png), [checkpoint-consultation-3.png](evidence/checkpoint-consultation-3.png) |
+| C-02 answer | 4–5 Dec 2026 | Teacher's reply in Teams | 4 Dec: the site will probably be fixed. 5 Dec: sent the InfinityFree help article "Help, I cannot connect to FTP", said it should work without paid plans and that other students are submitting. Design advice: not given yet. | [checkpoint-consultation-3.png](evidence/checkpoint-consultation-3.png) |
+
+**What changed after C-02:** no temporary second host; deployment stays on InfinityFree. Next step from the article: log in to the hosting control panel once (this enables FTP for new accounts), then upload through the File Manager or an FTP client.
 
 ## 01 Requirements
 
