@@ -13,5 +13,11 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "The free hosting (InfinityFree) adds its own browser check and cookie; the site itself sets no cookies. Automated tools without JavaScript cannot open the live site, so hosted checks were done manually (T-33).",
+    "New InfinityFree subdomains may need up to 72 hours of DNS propagation in some networks.",
+    "No contact form or backend by design: contact is by email and professional links only.",
+    "Formal supervision checkpoints were not held; consultations with the teacher are recorded in docs/08_checkpoints.md.",
+    "The AI chat on claude.ai is private and is not shared as a public link; every exact prompt and complete response is recorded in ai/exchange-01.md ... exchange-08.md with screenshots in docs/evidence/."
+  ]
 }

@@ -1,2 +1,7 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/serikkulinkar07-png/tsis01-24B032025
+Vibe platform: Claude (claude.ai), model Claude Opus 5.5
+Vibe platform project: not published - the claude.ai chat is private. The exact prompts and complete responses of all 8 exchanges are in ai/exchange-01.md ... exchange-08.md, with screenshots in docs/evidence/ex01-*.png ... ex08-*.png and the initial prompt and first output in docs/evidence/.
+Source of the website: src/ (uploaded unchanged to InfinityFree htdocs)
+Instructions: README.md, AGENTS.md
+Diagram sources: docs/diagrams/*.mmd, docs/diagrams/wireframe-desktop.md, docs/diagrams/wireframe-mobile.md
+Licenses: LICENSES.md

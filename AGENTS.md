@@ -19,6 +19,8 @@ Instructions for any AI coding agent (or person) changing this repository.
 | Screenshots | `python3 docs/tools/check_site.py --shots <dir>` |
 | Visual regression (refactoring must not change pixels) | `git archive <commit> src \| tar -x -C /tmp/old && python3 docs/tools/compare_screens.py /tmp/old/src` |
 | Render a diagram | `mmdc -i docs/diagrams/<name>.mmd -o docs/diagrams/<name>.svg` |
+| Build report and AI evidence PDFs | `python3 docs/tools/build_pdfs.py` (from `docs/*.md`, CSVs and `ai/`) |
+| Build the presentation | `PPTX_SKILL=<pptx skill dir> node docs/tools/build_deck.js` (pptxgenjs) |
 
 ## Conventions
 
